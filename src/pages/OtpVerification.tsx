@@ -141,7 +141,7 @@ export default function OtpVerification() {
           <div className="absolute right-1/3 top-24 h-3 w-3 rounded-full bg-brand-green-300/70" />
         </div>
 
-        <div className="relative z-10 mx-auto max-w-7xl px-6 py-14 sm:py-16 lg:px-10">
+        <div className="relative z-10 mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-16 lg:px-10">
           {/* Decorative leaf — above the section on mobile/tablet */}
           <img
             src={leafImg}
@@ -170,7 +170,7 @@ export default function OtpVerification() {
               {/* Leaf above / around the upper area of the card */}
               <Leaf className="-top-14 right-0 hidden w-36 -rotate-12 sm:-top-20 sm:-right-4 lg:block xl:-right-10 xl:-top-24 xl:w-44" />
 
-              <div className="otp-card relative z-10 w-full max-w-[560px] rounded-[28px] border border-white/10 bg-white p-7 shadow-[0_35px_80px_-25px_rgba(0,0,0,0.7)] sm:p-9 lg:p-10">
+              <div className="otp-card relative z-10 w-full max-w-[560px] rounded-[28px] border border-white/10 bg-white p-5 shadow-[0_35px_80px_-25px_rgba(0,0,0,0.7)] sm:p-9 lg:p-10">
                 {/* OTP box states + premium focus/fill animations */}
                 <style>{`
                   .otp-card .otp-box {
@@ -236,9 +236,9 @@ export default function OtpVerification() {
                 </p>
 
                 {/* Email Row */}
-                <div className="mt-3 flex items-center justify-center gap-2">
+                <div className="mt-3 flex flex-wrap items-center justify-center gap-2">
                   <EmailIcon sx={{ fontSize: 16, color: "#0a1f3d", opacity: 0.6 }} />
-                  <span className="text-sm font-semibold text-navy-950">
+                  <span className="text-sm font-semibold [overflow-wrap:anywhere] text-navy-950">
                     john.doe@example.com
                   </span>
                   <button className="text-sm font-bold text-brand-green-700 transition-colors hover:text-brand-green-800 hover:underline">
@@ -252,7 +252,7 @@ export default function OtpVerification() {
                 </p>
 
                 {/* OTP Inputs */}
-                <div className="mt-5 flex items-center justify-center gap-2.5 sm:gap-3">
+                <div className="mt-5 flex items-center justify-center gap-1.5 min-[375px]:gap-2 sm:gap-3">
                   {otp.map((digit, i) => (
                     <input
                       key={i}
@@ -267,7 +267,7 @@ export default function OtpVerification() {
                       }}
                       onKeyDown={(e) => handleKeyDown(i, e)}
                       onFocus={() => setActiveIndex(i)}
-                      className={`otp-box h-14 w-11 rounded-xl border-2 bg-white text-center text-xl font-bold text-navy-950 focus:outline-none sm:h-16 sm:w-14 ${
+                      className={`otp-box h-11 w-9 rounded-xl border-2 bg-white text-center text-lg font-bold text-navy-950 focus:outline-none min-[375px]:h-12 min-[375px]:w-11 min-[375px]:text-xl sm:h-16 sm:w-14 ${
                         activeIndex === i ? "is-active" : digit ? "is-filled" : ""
                       }`}
                     />
@@ -280,7 +280,7 @@ export default function OtpVerification() {
                 )}
 
                 {/* Timer */}
-                <div className="mt-5 flex items-center justify-center gap-2.5">
+                <div className="mt-5 flex flex-wrap items-center justify-center gap-2">
                   <span className="text-sm font-medium text-navy-900/75">
                     The OTP will expire in
                   </span>
@@ -348,7 +348,7 @@ export default function OtpVerification() {
                 </div>
 
                 {/* Security Message */}
-                <div className="mt-6 flex items-center gap-3 rounded-2xl border border-brand-green-300/80 bg-brand-green-100/70 px-5 py-4 shadow-sm">
+                <div className="mt-6 flex items-center gap-3 rounded-2xl border border-brand-green-300/80 bg-brand-green-100/70 px-4 py-3.5 shadow-sm sm:px-5 sm:py-4">
                   <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-brand-green-600 text-white shadow-sm">
                     <LockIcon sx={{ fontSize: 16 }} />
                   </span>

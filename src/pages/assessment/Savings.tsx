@@ -283,7 +283,7 @@ export default function Savings() {
         }
       `}</style>
       <AssessmentHeader />
-      <main className="relative z-10 mx-auto max-w-7xl px-6 py-6 lg:px-10">
+      <main className="relative z-10 mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-10">
         {/* ─── TOP ROW: Assessment Journey Progress ─── */}
         <AssessmentJourneyProgress
           currentStep={7}
@@ -294,7 +294,7 @@ export default function Savings() {
         {/* ─── MAIN CONTENT: Two Columns ─── */}
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-[1fr_360px]">
           {/* LEFT — Form Card */}
-          <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-[0_2px_12px_rgba(13,37,73,0.06)] sm:p-6">
+          <div className="min-w-0 rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_2px_12px_rgba(13,37,73,0.06)] sm:p-6">
             <div className="mb-6">
               <div className="mb-1.5 flex items-center gap-2.5">
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-brand-green-100 text-brand-green-700">
@@ -325,7 +325,7 @@ export default function Savings() {
                         >
                           <cat.icon sx={{ fontSize: 28 }} />
                         </span>
-                        <div className="min-w-0 flex-1">
+                        <div className="min-w-[150px] flex-1">
                           <p className="text-base font-bold text-navy-950">
                             {cat.label}
                           </p>
@@ -333,8 +333,8 @@ export default function Savings() {
                             {cat.desc}
                           </p>
                         </div>
-                        <div className="ml-auto flex shrink-0 flex-col items-end gap-2 sm:flex-row sm:items-center sm:gap-3">
-                        <div className="relative w-[170px] shrink-0 sm:w-[200px]">
+                        <div className="ml-auto flex w-full shrink-0 flex-col items-stretch gap-2 sm:w-auto sm:flex-row sm:items-center sm:gap-3">
+                        <div className="relative w-full shrink-0 sm:w-[200px]">
                           <span className="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3.5 text-base font-extrabold text-navy-950">
                             ₹
                           </span>
@@ -426,7 +426,7 @@ export default function Savings() {
                     >
                       <cat.icon sx={{ fontSize: 28 }} />
                     </span>
-                    <div className="min-w-0 flex-1">
+                    <div className="min-w-[150px] flex-1">
                       <p className="text-base font-bold text-navy-950">
                         {cat.label}
                       </p>
@@ -434,7 +434,7 @@ export default function Savings() {
                         {cat.desc}
                       </p>
                     </div>
-                    <div className="relative ml-auto w-[170px] shrink-0 sm:w-[200px]">
+                    <div className="relative ml-auto w-full shrink-0 sm:w-[200px]">
                       <span className="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3.5 text-base font-extrabold text-navy-950">
                         ₹
                       </span>
@@ -456,7 +456,7 @@ export default function Savings() {
             </div>
 
             {/* Total Savings Value */}
-            <div className="mt-6 flex items-center justify-between rounded-xl border-2 border-brand-green-300 bg-brand-green-50/80 px-5 py-4 shadow-xs">
+            <div className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-xl border-2 border-brand-green-300 bg-brand-green-50/80 px-4 py-4 shadow-xs sm:px-5">
               <div className="flex items-center gap-3">
                 <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-green-100 text-brand-green-700">
                   <AccountBalanceWalletIcon sx={{ fontSize: 22 }} />
@@ -480,7 +480,7 @@ export default function Savings() {
             </div>
 
             {/* Buttons */}
-            <div className="mt-4 flex items-center justify-between">
+            <div className="mt-4 flex items-center justify-between gap-3">
               <button
                 type="button"
                 onClick={() => navigate("/liabilities")}
@@ -613,8 +613,8 @@ export default function Savings() {
       </main>
 
       {/* ─── INVESTMENT RISK GUIDANCE ─── */}
-      <section className="mx-auto max-w-7xl px-6 pb-16 lg:px-10">
-        <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-[0_2px_12px_rgba(13,37,73,0.06)] sm:p-6">
+      <section className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-10">
+        <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_2px_12px_rgba(13,37,73,0.06)] sm:p-6">
           <div className="flex flex-col gap-6 sm:flex-row sm:items-start">
             <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-brand-green-50 text-brand-green-600">
               <TrendingUpIcon sx={{ fontSize: 22 }} />

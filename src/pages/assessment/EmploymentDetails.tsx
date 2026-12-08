@@ -231,7 +231,7 @@ export default function EmploymentDetails() {
         }
       `}</style>
       <AssessmentHeader />
-      <main className="relative z-10 mx-auto max-w-7xl px-6 py-6 lg:px-10">
+      <main className="relative z-10 mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-10">
         {/* ─── TOP ROW: Assessment Journey Progress ─── */}
         <AssessmentJourneyProgress
           currentStep={2}
@@ -242,7 +242,7 @@ export default function EmploymentDetails() {
         {/* ─── MAIN CONTENT: Two Columns ─── */}
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-[1fr_360px]">
           {/* LEFT — Form Card */}
-          <div className="rounded-2xl border border-slate-200/90 bg-white p-6 shadow-sm sm:p-6">
+          <div className="min-w-0 rounded-2xl border border-slate-200/90 bg-white p-4 shadow-sm sm:p-6">
             {/* Employment Type */}
             <div>
               <div className="mb-1.5 flex items-center gap-2.5">
@@ -256,13 +256,13 @@ export default function EmploymentDetails() {
               <p className="mt-1 text-sm font-medium text-slate-600">
                 Select the type of your employment
               </p>
-              <div className="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3 xl:grid-cols-5">
+              <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 xl:grid-cols-5">
                 {EMPLOYMENT_TYPES.map((opt) => (
                   <button
                     key={opt.label}
                     type="button"
                     onClick={() => handleTypeChange(opt.label)}
-                    className={`option-card-interactive relative flex flex-col items-center gap-3 rounded-xl border-2 px-4 py-5 text-center cursor-pointer transition-all duration-200 ${
+                    className={`option-card-interactive relative flex flex-col items-center gap-2.5 rounded-xl border-2 px-3 py-4 text-center cursor-pointer transition-all duration-200 sm:gap-3 sm:px-4 sm:py-5 ${
                       employmentType === opt.label
                         ? "selected border-brand-green-500 bg-brand-green-50/80 shadow-xs"
                         : "border-slate-300 bg-white"
@@ -665,7 +665,7 @@ export default function EmploymentDetails() {
             )}
 
             {/* Bottom Buttons */}
-            <div className="mt-4 flex items-center justify-between">
+            <div className="mt-4 flex items-center justify-between gap-3">
               <button
                 type="button"
                 onClick={() => navigate("/personal-information")}

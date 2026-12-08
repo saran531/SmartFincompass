@@ -385,16 +385,16 @@ export default function AssessmentJourneyProgress({
       </svg>
 
       {/* ─── Header: title + subtitle + step chip ─── */}
-      <div className="relative z-20 flex flex-col gap-3 px-6 pt-6 sm:flex-row sm:items-start sm:justify-between sm:px-8 sm:pt-7">
+      <div className="relative z-20 flex flex-col gap-3 px-4 pt-5 sm:flex-row sm:items-start sm:justify-between sm:px-8 sm:pt-7">
         <div className="min-w-0">
           {headerExtra}
           {title && (
-            <h1 className="text-3xl font-extrabold tracking-tight text-navy-950 sm:text-4xl">
+            <h1 className="text-2xl font-extrabold tracking-tight text-navy-950 sm:text-3xl lg:text-4xl">
               {title}
             </h1>
           )}
           {subtitle && (
-            <p className="mt-2 max-w-xl text-[15px] font-medium leading-relaxed text-navy-900/75 sm:text-base">
+            <p className="mt-2 max-w-xl text-sm font-medium leading-relaxed text-navy-900/75 sm:text-base">
               {subtitle}
             </p>
           )}

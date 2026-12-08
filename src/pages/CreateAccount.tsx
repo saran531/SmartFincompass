@@ -145,14 +145,14 @@ export default function CreateAccount() {
             <div className="absolute inset-x-0 bottom-0 h-44 bg-gradient-to-t from-brand-green-600/25 to-transparent" />
           </div>
 
-          <div className="relative z-10 mx-auto max-w-7xl px-6 py-16 sm:py-20 lg:px-10">
-            <div className="grid grid-cols-1 gap-14 lg:grid-cols-2 lg:items-start lg:gap-16">
+          <div className="relative z-10 mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-20 lg:px-10">
+            <div className="grid grid-cols-1 gap-12 sm:gap-14 lg:grid-cols-2 lg:items-start lg:gap-16">
               {/* LEFT SIDE — Marketing Content */}
               <div className="flex flex-col">
                 <p className="text-xs font-bold uppercase tracking-widest text-brand-green-400">
                   Join SmartFin Compass
                 </p>
-                <h1 className="mt-4 text-4xl font-extrabold leading-tight text-white sm:text-5xl">
+                <h1 className="mt-4 text-3xl font-extrabold leading-tight text-white sm:text-5xl">
                   Create Your Account
                   <br />
                   & Take Control of
@@ -205,7 +205,7 @@ export default function CreateAccount() {
                 {/* Leaf peeking from behind the left edge of the card */}
                 <Leaf className="top-24 -left-6 hidden w-28 -rotate-12 scale-x-[-1] sm:block lg:-left-24 lg:w-36" />
 
-                <div className="relative z-10 w-full max-w-[440px] rounded-[28px] border border-white/10 bg-white p-7 shadow-[0_35px_80px_-25px_rgba(0,0,0,0.7)] sm:p-9 lg:p-10">
+                <div className="relative z-10 w-full max-w-[440px] rounded-[28px] border border-white/10 bg-white p-5 shadow-[0_35px_80px_-25px_rgba(0,0,0,0.7)] sm:p-9 lg:p-10">
                   {/* Logo */}
                   <div className="flex justify-center">
                     <span className="flex h-16 w-16 items-center justify-center rounded-2xl bg-brand-green-50 text-brand-green-600 ring-1 ring-brand-green-100">
@@ -452,7 +452,7 @@ export default function CreateAccount() {
           <div className="absolute inset-0 bg-tech-grid-light opacity-40" />
         </div>
 
-        <div className="relative z-10 mx-auto flex max-w-7xl flex-col items-center justify-between gap-8 px-6 py-14 sm:flex-row lg:px-10 xl:pr-72">
+        <div className="relative z-10 mx-auto flex max-w-7xl flex-col items-center justify-between gap-8 px-4 py-12 sm:flex-row sm:px-6 sm:py-14 lg:px-10 xl:pr-72">
           <div className="flex items-center gap-5">
             <span className="grid h-14 w-14 shrink-0 place-items-center rounded-full bg-white text-brand-green-600 shadow-[0_10px_25px_-8px_rgba(3,40,25,0.5)]">
               <SendIcon sx={{ fontSize: 24 }} />

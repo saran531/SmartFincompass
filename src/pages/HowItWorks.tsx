@@ -133,12 +133,12 @@ export default function HowItWorks() {
           {/* Premium fintech backdrop */}
           <HeroBackdrop />
 
-          <div className="relative z-10 mx-auto grid max-w-7xl gap-14 px-6 py-20 lg:grid-cols-2 lg:items-center lg:gap-10 lg:px-10 lg:py-24">
+          <div className="relative z-10 mx-auto grid max-w-7xl gap-12 px-4 py-14 sm:gap-14 sm:px-6 sm:py-20 lg:grid-cols-2 lg:items-center lg:gap-10 lg:px-10 lg:py-24">
             <div className="relative z-10 animate-fade-in-up">
               <p className="text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-green-400">
                 How It Works
               </p>
-              <h1 className="mt-4 text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.1] text-white">
+              <h1 className="mt-4 text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.1] text-white">
                 Your Journey to{" "}
                 <span className="text-brand-green-400">Financial Clarity</span>{" "}
                 Starts Here
@@ -337,20 +337,20 @@ export default function HowItWorks() {
                   {TIMELINE_STEPS.map((s) => (
                     <div
                       key={s.num}
-                      className="group relative flex items-start gap-5 lg:gap-6"
+                      className="group relative flex items-start gap-3 sm:gap-5 lg:gap-6"
                     >
                       {/* Step number bubble */}
-                      <div className="relative z-10 flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-brand-green-500 text-sm sm:text-base font-bold text-white shadow-[0_0_20px_rgba(34,181,115,0.25)] ring-4 ring-navy-950 transition-shadow duration-300 group-hover:shadow-[0_0_30px_rgba(34,181,115,0.35)]">
+                      <div className="relative z-10 flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand-green-500 text-xs sm:h-12 sm:w-12 sm:text-base font-bold text-white shadow-[0_0_20px_rgba(34,181,115,0.25)] ring-4 ring-navy-950 transition-shadow duration-300 group-hover:shadow-[0_0_30px_rgba(34,181,115,0.35)]">
                         {s.num}
                       </div>
 
                       {/* Content card */}
-                      <div className="card-hover-effect flex-1 rounded-2xl border border-white/15 bg-navy-900/90 p-5 shadow-[0_18px_40px_-24px_rgba(0,0,0,0.85),inset_0_1px_0_0_rgba(255,255,255,0.07)] transition-all duration-300 group-hover:border-brand-green-400/60 sm:p-6">
-                        <div className="flex items-start gap-4">
-                          <span className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-xl transition-transform duration-300 group-hover:scale-105 ${s.color}`}>
-                            <s.icon sx={{ fontSize: 24 }} />
+                      <div className="card-hover-effect min-w-0 flex-1 rounded-2xl border border-white/15 bg-navy-900/90 p-4 shadow-[0_18px_40px_-24px_rgba(0,0,0,0.85),inset_0_1px_0_0_rgba(255,255,255,0.07)] transition-all duration-300 group-hover:border-brand-green-400/60 sm:p-6">
+                        <div className="flex flex-col items-start gap-3 sm:flex-row sm:gap-4">
+                          <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl transition-transform duration-300 group-hover:scale-105 sm:h-12 sm:w-12 ${s.color}`}>
+                            <s.icon sx={{ fontSize: 22 }} />
                           </span>
-                          <div>
+                          <div className="min-w-0">
                             <h3 className="text-lg sm:text-xl font-bold text-white group-hover:text-brand-green-400 transition-colors duration-300">
                               {s.title}
                             </h3>
@@ -461,7 +461,7 @@ export default function HowItWorks() {
             </div>
 
             <div className="relative mt-14">
-              <div className="card-hover-effect rounded-3xl border border-white/10 bg-navy-900/85 p-8 shadow-xl backdrop-blur-md sm:p-10">
+              <div className="card-hover-effect rounded-3xl border border-white/10 bg-navy-900/85 p-5 shadow-xl backdrop-blur-md sm:p-10">
                 <div className="mb-6 flex items-center gap-2">
                   <span className="rounded-full bg-brand-green-500/20 border border-brand-green-400/30 px-3.5 py-1 text-xs sm:text-sm font-semibold text-brand-green-400">
                     Personalized for your financial profile
@@ -655,17 +655,17 @@ export default function HowItWorks() {
                 Take the first step toward financial clarity. Complete your SmartFin Compass assessment and discover where you stand — and what you can do next.
               </p>
 
-              <div className="mt-10 flex flex-wrap items-center justify-center gap-5">
+              <div className="mt-10 flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-5">
                 <Link
                   to="/login"
-                  className="group/btn btn-hover-effect inline-flex items-center gap-2.5 rounded-lg bg-brand-green-500 px-10 py-4 text-sm sm:text-base font-semibold text-white shadow-lg shadow-brand-green-500/25 transition-all duration-250 hover:bg-brand-green-600"
+                  className="group/btn btn-hover-effect inline-flex items-center justify-center gap-2.5 rounded-lg bg-brand-green-500 px-6 py-3.5 text-sm sm:px-10 sm:py-4 sm:text-base font-semibold text-white shadow-lg shadow-brand-green-500/25 transition-all duration-250 hover:bg-brand-green-600"
                 >
                   Start Your Assessment
                   <ArrowForwardIcon fontSize="small" className="transition-transform duration-250 group-hover/btn:translate-x-1" />
                 </Link>
                 <Link
                   to="/features"
-                  className="group/btn btn-hover-effect inline-flex items-center gap-2.5 rounded-lg border border-navy-950/20 px-10 py-4 text-sm sm:text-base font-semibold text-navy-950 transition-all duration-250 hover:border-brand-green-500 hover:text-brand-green-600"
+                  className="group/btn btn-hover-effect inline-flex items-center justify-center gap-2.5 rounded-lg border border-navy-950/20 px-6 py-3.5 text-sm sm:px-10 sm:py-4 sm:text-base font-semibold text-navy-950 transition-all duration-250 hover:border-brand-green-500 hover:text-brand-green-600"
                 >
                   Explore SmartFin Compass
                 </Link>

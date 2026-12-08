@@ -134,8 +134,8 @@ export default function WelcomeScreen() {
 
       <main className="relative z-10">
         {/* ─── HERO SECTION ─── */}
-        <section className="relative animate-fade-in px-4 pb-4 pt-6 sm:px-6 sm:pt-8 lg:px-8">
-          <div className="relative mx-auto grid max-w-7xl gap-12 overflow-hidden rounded-[28px] border border-sky-200/80 bg-[radial-gradient(ellipse_at_top_left,rgba(13,37,73,0.07),transparent_55%),linear-gradient(135deg,rgba(56,189,248,0.10)_0%,rgba(45,212,191,0.12)_55%,rgba(255,255,255,0.7)_100%)] px-6 py-14 shadow-[0_20px_60px_-20px_rgba(13,37,73,0.25),0_0_0_1px_rgba(255,255,255,0.7)_inset] sm:py-16 lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-10 lg:py-20">
+        <section className="relative animate-fade-in px-4 pb-4 pt-5 sm:px-6 sm:pt-8 lg:px-8">
+          <div className="relative mx-auto grid max-w-7xl gap-10 overflow-hidden rounded-[28px] border border-sky-200/80 bg-[radial-gradient(ellipse_at_top_left,rgba(13,37,73,0.07),transparent_55%),linear-gradient(135deg,rgba(56,189,248,0.10)_0%,rgba(45,212,191,0.12)_55%,rgba(255,255,255,0.7)_100%)] px-4 py-10 shadow-[0_20px_60px_-20px_rgba(13,37,73,0.25),0_0_0_1px_rgba(255,255,255,0.7)_inset] sm:gap-12 sm:px-6 sm:py-16 lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-10 lg:py-20">
             {/* Hero decorative shapes */}
             <div aria-hidden="true" className="pointer-events-none absolute inset-0">
               <div className="absolute -left-40 -top-32 h-[500px] w-[500px] rounded-full bg-brand-green-100/70 blur-3xl" />
@@ -164,7 +164,7 @@ export default function WelcomeScreen() {
                 Welcome to SmartFin Compass 👋
               </span>
 
-              <h1 className="mt-7 text-4xl font-extrabold leading-[1.1] text-navy-950 sm:text-5xl">
+              <h1 className="mt-6 text-3xl font-extrabold leading-[1.1] text-navy-950 sm:mt-7 sm:text-5xl">
                 Let's Assess Your
                 <br />
                 <span className="text-brand-green-600">Financial Readiness</span>
@@ -226,8 +226,8 @@ export default function WelcomeScreen() {
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(56,189,248,0.08)_0%,rgba(255,255,255,0)_50%,rgba(45,212,191,0.05)_100%)]"
           />
-          <div className="relative mx-auto max-w-7xl px-6 py-12 sm:py-14 lg:px-10">
-            <div className="rounded-3xl border border-sky-200/70 bg-gradient-to-b from-white/95 via-white/90 to-sky-50/40 p-8 shadow-[0_10px_40px_-12px_rgba(56,189,248,0.18),0_6px_28px_rgba(13,37,73,0.07)] backdrop-blur-sm sm:p-10 ring-1 ring-brand-green-500/5">
+          <div className="relative mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-14 lg:px-10">
+            <div className="rounded-3xl border border-sky-200/70 bg-gradient-to-b from-white/95 via-white/90 to-sky-50/40 p-5 shadow-[0_10px_40px_-12px_rgba(56,189,248,0.18),0_6px_28px_rgba(13,37,73,0.07)] backdrop-blur-sm sm:p-10 ring-1 ring-brand-green-500/5">
             <div className="grid grid-cols-1 gap-10 lg:grid-cols-[1fr_auto_auto]">
               {/* Left — Steps */}
               <div>
@@ -327,7 +327,7 @@ export default function WelcomeScreen() {
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(45,212,191,0.07)_0%,rgba(56,189,248,0.06)_50%,rgba(45,212,191,0.04)_100%)]"
           />
-          <div className="relative mx-auto max-w-7xl px-6 pb-16 pt-2 lg:px-10">
+          <div className="relative mx-auto max-w-7xl px-4 pb-12 pt-2 sm:px-6 sm:pb-16 lg:px-10">
           <div className="relative overflow-hidden rounded-3xl border border-brand-green-300/70 bg-gradient-to-br from-brand-green-50/90 via-white to-sky-50/70 shadow-[0_14px_44px_rgba(24,154,99,0.14),0_6px_24px_rgba(13,37,73,0.06)]">
             {/* Subtle background glow highlights */}
             <div className="pointer-events-none absolute -left-20 -top-20 h-64 w-64 rounded-full bg-brand-green-200/30 blur-2xl" />
@@ -344,7 +344,7 @@ export default function WelcomeScreen() {
               }}
             />
 
-            <div className="relative z-10 grid items-center gap-8 px-6 py-12 sm:px-10 sm:py-14 lg:grid-cols-2 lg:gap-10 lg:px-14">
+            <div className="relative z-10 grid items-center gap-8 px-5 py-10 sm:px-10 sm:py-14 lg:grid-cols-2 lg:gap-10 lg:px-14">
               {/* LEFT — Illustration */}
               <div className="flex justify-center lg:justify-start">
                 <img
@@ -372,7 +372,7 @@ export default function WelcomeScreen() {
                   <div className="pointer-events-none absolute -inset-2 animate-pulse-glow rounded-3xl bg-brand-green-400/40 blur-xl" />
                   <Link
                     to="/personal-information"
-                    className="relative inline-flex items-center gap-3 rounded-2xl bg-gradient-to-r from-brand-green-500 via-brand-green-500 to-emerald-500 px-10 py-4.5 text-lg font-bold text-white shadow-[0_12px_34px_rgba(24,154,99,0.45)] ring-1 ring-white/25 transition-all duration-300 hover:-translate-y-1 hover:scale-105 hover:bg-gradient-to-r hover:from-brand-green-600 hover:via-brand-green-600 hover:to-emerald-600 hover:shadow-[0_18px_46px_rgba(24,154,99,0.6)] active:translate-y-0 active:scale-[0.98] sm:px-12 sm:py-5 sm:text-xl"
+                    className="relative inline-flex items-center gap-3 rounded-2xl bg-gradient-to-r from-brand-green-500 via-brand-green-500 to-emerald-500 px-7 py-4 text-base font-bold text-white shadow-[0_12px_34px_rgba(24,154,99,0.45)] ring-1 ring-white/25 transition-all duration-300 hover:-translate-y-1 hover:scale-105 hover:bg-gradient-to-r hover:from-brand-green-600 hover:via-brand-green-600 hover:to-emerald-600 hover:shadow-[0_18px_46px_rgba(24,154,99,0.6)] active:translate-y-0 active:scale-[0.98] sm:px-12 sm:py-5 sm:text-xl"
                   >
                     Start Assessment
                     <span className="transition-transform duration-300 group-hover:translate-x-1.5">
@@ -397,8 +397,8 @@ export default function WelcomeScreen() {
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(56,189,248,0.07)_0%,rgba(255,255,255,0)_45%,rgba(56,189,248,0.05)_100%)]"
           />
-          <div className="relative mx-auto max-w-7xl px-6 py-12 sm:py-14 lg:px-10">
-            <div className="relative overflow-hidden rounded-3xl border border-sky-200/70 bg-white/70 p-8 shadow-[0_10px_40px_-14px_rgba(56,189,248,0.16),0_6px_24px_rgba(13,37,73,0.06)] backdrop-blur-sm sm:p-10">
+          <div className="relative mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-14 lg:px-10">
+            <div className="relative overflow-hidden rounded-3xl border border-sky-200/70 bg-white/70 p-5 shadow-[0_10px_40px_-14px_rgba(56,189,248,0.16),0_6px_24px_rgba(13,37,73,0.06)] backdrop-blur-sm sm:p-10">
               <div
                 aria-hidden="true"
                 className="pointer-events-none absolute right-6 top-6 h-24 w-24 opacity-40"
@@ -456,8 +456,8 @@ export default function WelcomeScreen() {
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(45,212,191,0.07)_0%,rgba(45,212,191,0.04)_55%,rgba(56,189,248,0.05)_100%)]"
           />
-          <div className="relative mx-auto max-w-7xl px-6 pb-20 pt-4 lg:px-10">
-          <div className="flex flex-col items-start gap-5 rounded-2xl border border-brand-green-300/70 bg-gradient-to-r from-brand-green-50 via-emerald-50/80 to-sky-50/60 px-8 py-6 shadow-[0_10px_34px_-14px_rgba(24,154,99,0.3)] backdrop-blur-sm sm:flex-row sm:items-center sm:justify-between">
+          <div className="relative mx-auto max-w-7xl px-4 pb-16 pt-4 sm:px-6 sm:pb-20 lg:px-10">
+          <div className="flex flex-col items-start gap-5 rounded-2xl border border-brand-green-300/70 bg-gradient-to-r from-brand-green-50 via-emerald-50/80 to-sky-50/60 px-5 py-5 shadow-[0_10px_34px_-14px_rgba(24,154,99,0.3)] backdrop-blur-sm sm:flex-row sm:items-center sm:justify-between sm:px-8 sm:py-6">
             <div className="flex items-center gap-4">
               <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-brand-green-100 text-brand-green-700 border border-brand-green-200 shadow-sm ring-4 ring-brand-green-500/10">
                 <ShieldIcon sx={{ fontSize: 24 }} />

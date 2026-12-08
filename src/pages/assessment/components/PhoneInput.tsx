@@ -191,7 +191,7 @@ export default function PhoneInput({
 
           {/* Country Selector Menu */}
           {dropdownOpen && (
-            <div className="absolute left-0 top-full z-50 mt-1.5 w-72 sm:w-84 rounded-xl border border-slate-300 bg-white p-2.5 shadow-2xl">
+            <div className="absolute left-0 top-full z-50 mt-1.5 w-[min(18rem,calc(100vw-3rem))] sm:w-84 rounded-xl border border-slate-300 bg-white p-2.5 shadow-2xl">
               {/* Search box inside dropdown */}
               <div className="relative mb-2">
                 <span className="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3 text-slate-400">
@@ -247,7 +247,7 @@ export default function PhoneInput({
           onPaste={handlePaste}
           placeholder={placeholder}
           maxLength={12}
-          className={`h-12 w-full rounded-r-xl border bg-white px-4 text-sm sm:text-base font-semibold text-navy-950 placeholder:text-slate-400 transition-all duration-250 hover:border-slate-400 focus:border-brand-green-500 focus:outline-none focus:ring-2 focus:ring-brand-green-500/20 ${
+          className={`h-12 min-w-0 flex-1 rounded-r-xl border bg-white px-3.5 text-sm sm:px-4 sm:text-base font-semibold text-navy-950 placeholder:text-slate-400 transition-all duration-250 hover:border-slate-400 focus:border-brand-green-500 focus:outline-none focus:ring-2 focus:ring-brand-green-500/20 ${
             error
               ? "border-red-500 focus:border-red-600 focus:ring-red-500/20"
               : "border-slate-300"

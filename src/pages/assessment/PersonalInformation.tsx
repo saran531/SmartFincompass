@@ -149,7 +149,7 @@ export default function PersonalInformation() {
         .assessment-page .asmt-btn-next:active { transform: translateY(0); }
       `}</style>
       <AssessmentHeader />
-      <main className="relative z-10 mx-auto max-w-7xl px-6 py-6 lg:px-10">
+      <main className="relative z-10 mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-10">
         {/* ─── TOP ROW: Assessment Journey Progress ─── */}
         <AssessmentJourneyProgress
           currentStep={1}
@@ -160,9 +160,9 @@ export default function PersonalInformation() {
         {/* ─── MAIN CONTENT: Form + Sidebar ─── */}
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-12">
           {/* Left Column: Form */}
-          <div className="lg:col-span-8">
+          <div className="min-w-0 lg:col-span-8">
             {/* Basic Details Section */}
-            <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-6">
+            <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:p-6">
               <div className="mb-6 flex items-center gap-3">
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-brand-green-100 text-brand-green-700">
                   <PersonIcon sx={{ fontSize: 24 }} />
@@ -236,7 +236,7 @@ export default function PersonalInformation() {
                 </span>
                 Gender
               </label>
-              <div className="grid grid-cols-3 gap-4">
+              <div className="grid grid-cols-1 gap-3 min-[420px]:grid-cols-3 sm:gap-4">
                 {GENDER_OPTIONS.map((opt) => (
                   <button
                     key={opt.label}
@@ -303,7 +303,7 @@ export default function PersonalInformation() {
                     { key: "parents", label: "Parents", Icon: FamilyRestroomIcon, tone: "bg-sky-50 text-sky-600" },
                     { key: "other", label: "Other Dependents", Icon: GroupsIcon, tone: "bg-violet-50 text-violet-600" },
                   ].map((cat) => (
-                    <div key={cat.key} className="flex items-center justify-between rounded-lg border border-slate-200 bg-white px-3 py-2">
+                    <div key={cat.key} className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2">
                       <span className="flex items-center gap-2 text-xs sm:text-sm font-semibold text-navy-950">
                         <span className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-lg ${cat.tone}`}>
                           <cat.Icon sx={{ fontSize: 20 }} />
@@ -314,17 +314,17 @@ export default function PersonalInformation() {
                         <button
                           type="button"
                           onClick={() => setDependentsBreakdown((d) => ({ ...d, [cat.key]: Math.max(0, d[cat.key as keyof typeof d] - 1) }))}
-                          className="flex h-7 w-7 items-center justify-center rounded-l-md border border-r-0 border-slate-300 bg-slate-100 text-sm font-bold text-navy-950 hover:bg-slate-200 active:bg-slate-300"
+                          className="flex h-8 w-8 items-center justify-center rounded-l-md border border-r-0 border-slate-300 bg-slate-100 text-sm font-bold text-navy-950 hover:bg-slate-200 active:bg-slate-300"
                         >
                           −
                         </button>
-                        <span className="flex h-7 w-8 items-center justify-center border-y border-slate-300 bg-white text-xs font-bold text-navy-950">
+                        <span className="flex h-8 w-8 items-center justify-center border-y border-slate-300 bg-white text-xs font-bold text-navy-950">
                           {dependentsBreakdown[cat.key as keyof typeof dependentsBreakdown]}
                         </span>
                         <button
                           type="button"
                           onClick={() => setDependentsBreakdown((d) => ({ ...d, [cat.key]: Math.min(10, d[cat.key as keyof typeof d] + 1) }))}
-                          className="flex h-7 w-7 items-center justify-center rounded-r-md border border-l-0 border-slate-300 bg-slate-100 text-sm font-bold text-navy-950 hover:bg-slate-200 active:bg-slate-300"
+                          className="flex h-8 w-8 items-center justify-center rounded-r-md border border-l-0 border-slate-300 bg-slate-100 text-sm font-bold text-navy-950 hover:bg-slate-200 active:bg-slate-300"
                         >
                           +
                         </button>

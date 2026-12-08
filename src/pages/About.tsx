@@ -120,12 +120,12 @@ export default function About() {
           <div className="pointer-events-none absolute -bottom-32 -left-24 z-0 h-96 w-96 rounded-full bg-sky-500/10 blur-3xl" />
           <div className="pointer-events-none absolute bottom-28 left-1/3 z-0 h-72 w-72 rounded-full bg-cyan-500/10 blur-[120px]" />
 
-          <div className="relative z-10 mx-auto grid max-w-7xl gap-12 px-6 py-16 lg:grid-cols-[minmax(0,1fr)_auto_auto] lg:items-center lg:gap-6 lg:px-10 lg:py-24 xl:gap-8">
+          <div className="relative z-10 mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:gap-12 sm:px-6 sm:py-16 lg:grid-cols-[minmax(0,1fr)_auto_auto] lg:items-center lg:gap-6 lg:px-10 lg:py-24 xl:gap-8">
             <div className="animate-fade-in-up">
               <p className="text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-green-400">
                 About SmartFin Compass
               </p>
-              <h1 className="mt-4 text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.1] text-white">
+              <h1 className="mt-4 text-3xl sm:text-5xl lg:text-[42px] xl:text-6xl font-extrabold leading-[1.1] text-white">
                 Helping You Navigate Your{" "}
                 <span className="text-brand-green-400">Financial Future</span>{" "}
                 With Confidence
@@ -170,7 +170,7 @@ export default function About() {
                   <p className="text-xs sm:text-sm font-semibold text-slate-300">Financial Intelligence Platform</p>
                 </div>
 
-                <div className="mt-5 grid grid-cols-2 gap-3">
+                <div className="mt-5 grid grid-cols-1 gap-2.5 min-[360px]:grid-cols-2 sm:gap-3">
                   {[
                     { icon: SpeedIcon, label: "Health Score", color: "text-brand-green-400 bg-brand-green-500/20" },
                     { icon: AccountBalanceIcon, label: "Income", color: "text-sky-400 bg-sky-500/20" },
@@ -435,8 +435,8 @@ export default function About() {
                 </p>
               </div>
 
-              <div className="flex items-center justify-center gap-5 lg:justify-end lg:gap-6">
-                <div className="w-full max-w-md rounded-3xl border border-white/15 bg-white/5 p-8 text-center shadow-2xl backdrop-blur-xl sm:p-10 lg:w-72 lg:max-w-none lg:p-8 xl:w-80">
+              <div className="flex flex-col items-center justify-center gap-6 sm:flex-row sm:gap-5 lg:justify-end lg:gap-6">
+                <div className="w-full max-w-md rounded-3xl border border-white/15 bg-white/5 p-6 text-center shadow-2xl backdrop-blur-xl sm:p-10 lg:w-72 lg:max-w-none lg:p-8 xl:w-80">
                   <p className="text-2xl font-extrabold text-white xl:text-3xl">
                     Understand Better.
                   </p>
@@ -612,7 +612,7 @@ export default function About() {
               </h2>
             </div>
 
-            <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
+            <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-5">
               {PRINCIPLES.map((p) => (
                 <div
                   key={p.title}
@@ -820,10 +820,10 @@ export default function About() {
               {/* Soft connector line */}
               <div className="absolute left-0 right-0 top-1/2 hidden h-0.5 -translate-y-1/2 bg-gradient-to-r from-transparent via-navy-950/10 to-transparent lg:block" />
 
-              <div className="relative flex flex-wrap items-center justify-center gap-3">
+              <div className="relative flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
                 {JOURNEY_STEPS.map((step, i) => (
-                  <div key={step} className="flex items-center gap-3">
-                    <span className="rounded-full border border-navy-950/10 bg-white px-6 py-3 text-sm sm:text-base font-semibold text-navy-950 shadow-soft transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-green-500/50 hover:shadow-card">
+                  <div key={step} className="flex items-center gap-2 sm:gap-3">
+                    <span className="rounded-full border border-navy-950/10 bg-white px-4 py-2 text-xs sm:px-6 sm:py-3 sm:text-base font-semibold text-navy-950 shadow-soft transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-green-500/50 hover:shadow-card">
                       {step}
                     </span>
                     {i < JOURNEY_STEPS.length - 1 && (
@@ -849,7 +849,7 @@ export default function About() {
         {/* ─── SECTION 13: FINAL CTA ─── */}
         <section className="bg-white py-12 lg:py-16">
           <div className="mx-auto max-w-7xl px-6 lg:px-10">
-            <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-navy-900 via-navy-950 to-navy-900 px-6 py-14 text-center shadow-xl sm:px-10 md:px-36 lg:px-48 xl:px-56">
+            <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-navy-900 via-navy-950 to-navy-900 px-5 py-12 text-center shadow-xl sm:px-10 sm:py-14 md:px-32 lg:px-44 xl:px-56">
               <div className="pointer-events-none absolute -left-32 top-0 z-0 h-96 w-96 rounded-full bg-brand-green-500/10 blur-3xl" />
               <div className="pointer-events-none absolute -right-32 bottom-0 z-0 h-96 w-96 rounded-full bg-sky-500/10 blur-3xl" />
 

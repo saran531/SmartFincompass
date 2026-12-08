@@ -131,7 +131,7 @@ export default function Login() {
             <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-white via-white/60 to-transparent" />
           </div>
 
-          <div className="relative mx-auto max-w-7xl px-6 py-16 sm:py-20 lg:px-10">
+          <div className="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-20 lg:px-10">
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-2 lg:items-start lg:gap-16">
             {/* LEFT SIDE — Welcome + Benefits + Illustration */}
             <div className="flex flex-col">
@@ -178,7 +178,7 @@ export default function Login() {
 
             {/* RIGHT SIDE — Login Card */}
             <div className="flex justify-center lg:justify-end">
-              <div className="login-card relative w-full max-w-[440px] rounded-3xl border border-white/10 bg-[#0d2747] p-8 shadow-[0_24px_60px_-18px_rgba(2,12,32,0.55)] sm:p-10 [background-image:radial-gradient(140%_90%_at_90%_-10%,rgba(16,185,129,0.14),transparent_55%),radial-gradient(120%_80%_at_-10%_110%,rgba(16,185,129,0.08),transparent_60%),radial-gradient(100%_60%_at_0%_0%,rgba(255,255,255,0.07),transparent_50%),linear-gradient(165deg,#10325c_0%,#0d2747_55%,#0a1e3a_100%)]">
+              <div className="login-card relative w-full max-w-[440px] rounded-3xl border border-white/10 bg-[#0d2747] p-5 shadow-[0_24px_60px_-18px_rgba(2,12,32,0.55)] sm:p-10 [background-image:radial-gradient(140%_90%_at_90%_-10%,rgba(16,185,129,0.14),transparent_55%),radial-gradient(120%_80%_at_-10%_110%,rgba(16,185,129,0.08),transparent_60%),radial-gradient(100%_60%_at_0%_0%,rgba(255,255,255,0.07),transparent_50%),linear-gradient(165deg,#10325c_0%,#0d2747_55%,#0a1e3a_100%)]">
                 <style>{`
                   .login-card input::placeholder { color: rgb(148, 163, 184) !important; }
                   .login-card input[type="checkbox"]:checked {
@@ -192,7 +192,7 @@ export default function Login() {
                   src={paperRocketImg}
                   alt=""
                   aria-hidden="true"
-                  className="pointer-events-none absolute -right-3 -top-10 z-10 w-20 select-none drop-shadow-xl sm:-right-5 sm:-top-12 sm:w-24 lg:-right-6 lg:-top-14 lg:w-28"
+                  className="pointer-events-none absolute right-0 -top-8 z-10 w-16 select-none drop-shadow-xl sm:-right-5 sm:-top-12 sm:w-24 lg:-right-6 lg:-top-14 lg:w-28"
                 />
                 {/* Logo */}
                 <div className="flex justify-center">
@@ -263,7 +263,7 @@ export default function Login() {
                   </div>
 
                   {/* Remember / Forgot */}
-                  <div className="flex items-center justify-between">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
                     <label className="flex cursor-pointer items-center gap-2.5">
                       <input
                         type="checkbox"
@@ -352,18 +352,18 @@ export default function Login() {
         </section>
 
         {/* ─── TRUST BAR ─── */}
-        <section className="mx-auto max-w-7xl px-6 pb-20 lg:px-10">
-          <div className="grid grid-cols-1 gap-0 rounded-2xl border border-navy-950/5 bg-white shadow-[0_10px_40px_-12px_rgba(13,37,73,0.12)] sm:grid-cols-2 lg:grid-cols-4">
+        <section className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 sm:pb-20 lg:px-10">
+          <div className="grid grid-cols-1 gap-0 overflow-hidden rounded-2xl border border-navy-950/5 bg-white shadow-[0_10px_40px_-12px_rgba(13,37,73,0.12)] sm:grid-cols-2 lg:grid-cols-4">
             {TRUST_ITEMS.map((item, i) => (
               <div
                 key={item.title}
-                className={`flex items-center gap-4 px-8 py-6 ${
+                className={`flex items-center gap-4 px-5 py-5 sm:px-8 sm:py-6 ${
                   i < TRUST_ITEMS.length - 1
-                    ? "border-b border-navy-950/5 sm:border-b-0 sm:border-r lg:border-r"
+                    ? "border-b border-navy-950/5 lg:border-b-0 lg:border-r"
                     : ""
-                } ${i === 0 ? "rounded-tl-2xl sm:rounded-bl-2xl" : ""} ${
-                  i === TRUST_ITEMS.length - 1 ? "rounded-br-2xl sm:rounded-r-2xl" : ""
-                }`}
+                } ${i % 2 === 0 ? "sm:border-r lg:border-r" : "sm:border-r-0 lg:border-r"} ${
+                  i < 2 ? "sm:border-b lg:border-b-0" : "sm:border-b-0"
+                } ${i === TRUST_ITEMS.length - 1 ? "lg:border-r-0" : ""}`}
               >
                 <span
                   className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-full ${item.color}`}
@@ -382,7 +382,7 @@ export default function Login() {
 
       {/* ─── NEWSLETTER ─── */}
       <section className="relative overflow-hidden bg-gradient-to-r from-brand-green-600 via-brand-green-600 to-brand-green-700">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-8 px-6 py-14 sm:flex-row lg:px-10 xl:pr-56">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-8 px-4 py-12 sm:flex-row sm:px-6 sm:py-14 lg:px-10 xl:pr-56">
           <div className="flex items-center gap-5">
             <span className="grid h-14 w-14 shrink-0 place-items-center rounded-full bg-white text-brand-green-600">
               <SendIcon sx={{ fontSize: 24 }} />

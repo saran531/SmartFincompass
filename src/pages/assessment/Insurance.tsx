@@ -239,7 +239,7 @@ export default function Insurance() {
         /* ── Country code dropdown: position, stacking, overflow fixes ── */
         .assessment-page [class*="top-full"] {
           z-index: 1000 !important;
-          width: 300px !important;
+          width: min(300px, calc(100vw - 48px)) !important;
           max-width: calc(100vw - 32px);
           overflow-x: hidden;
         }
@@ -263,7 +263,7 @@ export default function Insurance() {
         }
       `}</style>
       <AssessmentHeader />
-      <main className="relative z-10 mx-auto max-w-7xl px-6 py-6 lg:px-10">
+      <main className="relative z-10 mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-10">
         {/* ─── TOP ROW: Assessment Journey Progress ─── */}
         <AssessmentJourneyProgress
           currentStep={8}
@@ -274,9 +274,9 @@ export default function Insurance() {
         {/* ─── MAIN CONTENT: Grid ─── */}
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
           {/* Left Column: Forms */}
-          <div className="lg:col-span-2">
+          <div className="min-w-0 lg:col-span-2">
             {/* Insurance Policies Section */}
-            <div className="rounded-2xl border border-navy-950/5 bg-white p-6 shadow-[0_2px_12px_rgba(13,37,73,0.04)]">
+            <div className="rounded-2xl border border-navy-950/5 bg-white p-4 shadow-[0_2px_12px_rgba(13,37,73,0.04)] sm:p-6">
               <div className="mb-5 flex items-center justify-between gap-4">
                 <div>
                   <h2 className="asmt-section-title text-lg font-extrabold text-navy-950 sm:text-xl">
@@ -353,7 +353,7 @@ export default function Insurance() {
             </div>
 
             {/* Nominee Details Section */}
-            <div className="asmt-ins-nominee mt-5 rounded-2xl border border-navy-950/5 bg-white p-6 shadow-[0_2px_12px_rgba(13,37,73,0.04)]">
+            <div className="asmt-ins-nominee mt-5 rounded-2xl border border-navy-950/5 bg-white p-4 shadow-[0_2px_12px_rgba(13,37,73,0.04)] sm:p-6">
               <div className="mb-4 flex items-center justify-between gap-4">
                 <div>
                   <h2 className="asmt-section-title text-lg font-extrabold text-navy-950 sm:text-xl">
@@ -368,9 +368,9 @@ export default function Insurance() {
                 </span>
               </div>
 
-              <div className="mt-4 rounded-xl border border-slate-200 bg-slate-50/60 p-5">
-                <div className="flex items-start gap-4">
-                  <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-sky-100 text-sky-600">
+              <div className="mt-4 rounded-xl border border-slate-200 bg-slate-50/60 p-4 sm:p-5">
+                <div className="flex flex-col items-start gap-4 sm:flex-row">
+                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-sky-100 text-sky-600 sm:h-14 sm:w-14">
                     <PersonIcon sx={{ fontSize: 26 }} />
                   </span>
                   <div className="grid w-full grid-cols-1 gap-4 sm:grid-cols-2">
@@ -426,7 +426,7 @@ export default function Insurance() {
             </div>
             
             {/* ─── Bottom Navigation: ONE continuous background container ─── */}
-            <div className="asmt-ins-nav flex flex-wrap items-center justify-between gap-x-4 gap-y-3 rounded-2xl border bg-white/95 px-5 py-3 shadow-[0_2px_12px_rgba(13,37,73,0.06)] backdrop-blur">
+            <div className="asmt-ins-nav mt-5 flex flex-wrap items-center justify-between gap-x-4 gap-y-3 rounded-2xl border bg-white/95 px-4 py-3 shadow-[0_2px_12px_rgba(13,37,73,0.06)] backdrop-blur sm:px-5">
               <button
                 type="button"
                 onClick={() => navigate("/savings")}
@@ -508,7 +508,7 @@ export default function Insurance() {
                   return (
                     <div
                       key={item.key}
-                      className="flex items-center justify-between text-sm"
+                      className="flex flex-wrap items-center justify-between gap-2 text-sm"
                     >
                       <div className="flex items-center gap-2.5">
                         <span

@@ -224,7 +224,7 @@ export default function Contact() {
           <div className="pointer-events-none absolute bottom-10 left-10 z-0 h-72 w-72 rounded-full bg-cyan-100/60 blur-[120px]" />
           <Leaf className="hidden left-4 top-6 w-16 opacity-60 lg:block xl:w-20" />
 
-          <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10">
+          <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
             <div className="grid grid-cols-1 gap-12 lg:grid-cols-2 lg:gap-14">
               {/* Left — Contact Info */}
               <div>
@@ -238,14 +238,14 @@ export default function Contact() {
                 <div className="mt-10 space-y-5">
                   <a
                     href="mailto:support@smartfincompass.com"
-                    className="group flex items-start gap-4 rounded-2xl border border-navy-950/10 bg-white p-6 shadow-soft card-hover-effect transition-all duration-300 hover:-translate-y-1 hover:border-brand-green-500/40 hover:shadow-card"
+                    className="group flex items-start gap-3.5 rounded-2xl border border-navy-950/10 bg-white p-4 shadow-soft card-hover-effect transition-all duration-300 hover:-translate-y-1 hover:border-brand-green-500/40 hover:shadow-card sm:gap-4 sm:p-6"
                   >
-                    <span className="flex h-13 w-13 shrink-0 items-center justify-center rounded-xl bg-sky-50 text-sky-500 transition-transform duration-300 group-hover:scale-110">
+                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-sky-50 text-sky-500 transition-transform duration-300 group-hover:scale-110 sm:h-13 sm:w-13">
                       <EmailIcon sx={{ fontSize: 26 }} />
                     </span>
                     <div className="min-w-0 flex-1">
                       <p className="text-lg font-bold text-navy-950 group-hover:text-brand-green-600 transition-colors duration-300">Email Us</p>
-                      <p className="mt-0.5 text-base font-semibold text-brand-green-600">support@smartfincompass.com</p>
+                      <p className="mt-0.5 text-sm font-semibold [overflow-wrap:anywhere] text-brand-green-600 sm:text-base">support@smartfincompass.com</p>
                       <p className="mt-1 text-sm font-medium text-navy-900/70">For general questions, support and assistance.</p>
                     </div>
                     <ChevronRightIcon
@@ -305,7 +305,7 @@ export default function Contact() {
               </div>
 
               {/* Right — Contact Form */}
-              <div className="relative rounded-3xl border border-navy-950/10 bg-white p-7 shadow-card sm:p-9">
+              <div className="relative rounded-3xl border border-navy-950/10 bg-white p-5 shadow-card sm:p-9">
                 {/* Decorative paper plane */}
                 <SendIcon
                   sx={{ fontSize: 44 }}
@@ -522,7 +522,7 @@ export default function Contact() {
           <div className="pointer-events-none absolute bottom-10 right-1/4 z-0 h-80 w-80 rounded-full bg-[#00E676]/10 blur-[120px]" />
           <Leaf className="hidden right-4 top-8 w-16 opacity-50 xl:block 2xl:w-20" />
 
-          <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10">
+          <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
             <div className="mx-auto max-w-2xl text-center">
               <p className="text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-green-400">
                 How Can We Help?
@@ -583,7 +583,7 @@ export default function Contact() {
           <Leaf className="hidden left-4 top-8 w-16 opacity-60 md:block xl:w-20" />
           <Leaf className="hidden right-5 bottom-8 w-16 rotate-90 opacity-60 lg:block xl:w-20" />
 
-          <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10">
+          <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
             <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-14">
               {/* FinancialFuture illustration — left */}
               <div className="flex justify-center lg:justify-start">
@@ -629,7 +629,7 @@ export default function Contact() {
           <div className="pointer-events-none absolute bottom-0 right-1/4 z-0 h-80 w-80 rounded-full bg-cyan-500/10 blur-[120px]" />
           <Leaf className="hidden left-4 top-6 w-16 opacity-50 xl:block 2xl:w-20" />
 
-          <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10">
+          <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
             <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-14">
               <div>
                 <span className="mb-5 inline-flex h-14 w-14 items-center justify-center rounded-full bg-brand-green-500/15 text-brand-green-400">
@@ -710,7 +710,7 @@ export default function Contact() {
           <Leaf className="hidden left-5 top-5 w-16 opacity-60 lg:block xl:w-20" />
           <Leaf className="hidden right-5 bottom-5 w-16 rotate-90 opacity-60 xl:block 2xl:w-20" />
 
-          <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10">
+          <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
             <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-[auto_minmax(0,1fr)_auto] lg:gap-10">
               {/* BuiltAround illustration — left */}
               <img

@@ -273,7 +273,7 @@ export default function IncomeDetails() {
         }
       `}</style>
       <AssessmentHeader />
-      <main className="relative z-10 mx-auto max-w-7xl px-6 py-6 lg:px-10">
+      <main className="relative z-10 mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-10">
         {/* ─── TOP ROW: Assessment Journey Progress ─── */}
         <AssessmentJourneyProgress
           currentStep={3}
@@ -284,7 +284,7 @@ export default function IncomeDetails() {
         {/* ─── MAIN CONTENT: Two Columns ─── */}
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-[1fr_360px]">
           {/* LEFT — Form Card */}
-          <div className="rounded-2xl border border-slate-200/90 bg-white p-6 shadow-sm sm:p-6">
+          <div className="min-w-0 rounded-2xl border border-slate-200/90 bg-white p-4 shadow-sm sm:p-6">
             <div className="mb-6">
               <div className="mb-1.5 flex items-center gap-2.5">
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-brand-green-100 text-brand-green-700">
@@ -303,7 +303,7 @@ export default function IncomeDetails() {
             <div className="space-y-4">
               {INCOME_SOURCES.map((src) => {
                 const headerField = src.key === "other" ? (
-                  <div className="relative w-full max-w-[200px] shrink-0">
+                  <div className="relative w-full shrink-0 sm:w-[200px]">
                     <span className="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3.5 text-base sm:text-lg font-black text-navy-950">
                       ₹
                     </span>
@@ -323,7 +323,7 @@ export default function IncomeDetails() {
                     </span>
                   </div>
                 ) : (
-                  <div className="relative w-full max-w-[200px] shrink-0">
+                  <div className="relative w-full shrink-0 sm:w-[200px]">
                     <span className="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3.5 text-base sm:text-lg font-black text-navy-950">
                       ₹
                     </span>
@@ -348,7 +348,7 @@ export default function IncomeDetails() {
                     >
                       <src.icon sx={{ fontSize: 24 }} />
                     </span>
-                    <div className="min-w-0 flex-1">
+                    <div className="min-w-[160px] flex-1">
                       <p className="text-base font-bold text-navy-950">
                         {src.label}
                       </p>
@@ -364,7 +364,7 @@ export default function IncomeDetails() {
                   return (
                     <div
                       key={src.key}
-                      className={`flex items-center gap-4 rounded-xl border p-4 transition-colors ${src.row}`}
+                      className={`flex flex-wrap items-center gap-3 rounded-xl border p-4 transition-colors sm:gap-4 ${src.row}`}
                     >
                       {headerContent}
                     </div>
@@ -376,7 +376,7 @@ export default function IncomeDetails() {
                     key={src.key}
                     className={`rounded-xl border ${src.row}`}
                   >
-                    <div className="flex items-center gap-4 p-4 transition-colors">
+                    <div className="flex flex-wrap items-center gap-3 p-4 transition-colors sm:gap-4">
                       {headerContent}
                     </div>
 
@@ -438,7 +438,7 @@ export default function IncomeDetails() {
             </div>
 
             {/* Total Monthly Income */}
-            <div className="mt-6 flex items-center justify-between rounded-xl border-2 border-brand-green-300 bg-brand-green-50/80 px-5 py-4 shadow-xs">
+            <div className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-xl border-2 border-brand-green-300 bg-brand-green-50/80 px-4 py-4 shadow-xs sm:px-5">
               <div className="flex items-center gap-3">
                 <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-green-100 text-brand-green-700 border border-brand-green-200">
                   <AccountBalanceWalletIcon sx={{ fontSize: 20 }} />
@@ -458,7 +458,7 @@ export default function IncomeDetails() {
             </div>
 
             {/* Buttons */}
-            <div className="mt-4 flex items-center justify-between">
+            <div className="mt-4 flex items-center justify-between gap-3">
               <button
                 type="button"
                 onClick={() => navigate("/employment-details")}

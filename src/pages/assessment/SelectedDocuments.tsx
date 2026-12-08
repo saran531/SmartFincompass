@@ -301,7 +301,7 @@ export default function SelectedDocuments() {
         }
       `}</style>
       <AssessmentHeader />
-      <main className="relative z-10 mx-auto max-w-7xl px-6 py-6 lg:px-10">
+      <main className="relative z-10 mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-10">
         {/* ─── TOP ROW: Assessment Journey Progress ─── */}
         <AssessmentJourneyProgress
           currentStep={11}
@@ -322,9 +322,9 @@ export default function SelectedDocuments() {
         {/* ─── MAIN CONTENT: Two Columns ─── */}
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-[1fr_360px]">
           {/* LEFT — Selected Documents List / Categories */}
-          <div className="space-y-4">
+          <div className="min-w-0 space-y-4">
             {/* Dynamic Document Count Summary Box */}
-            <div className="rounded-2xl border border-brand-green-300 bg-brand-green-50/70 p-6 flex items-center justify-between shadow-[0_2px_12px_rgba(13,37,73,0.04)]">
+            <div className="flex flex-col items-start justify-between gap-4 rounded-2xl border border-brand-green-300 bg-brand-green-50/70 p-4 shadow-[0_2px_12px_rgba(13,37,73,0.04)] sm:flex-row sm:items-center sm:p-6">
               <div className="flex items-center gap-4">
                 <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-brand-green-500 text-white shadow-sm">
                   <CheckCircleIcon sx={{ fontSize: 26 }} />
@@ -343,7 +343,7 @@ export default function SelectedDocuments() {
               <button
                 type="button"
                 onClick={() => navigate("/government-documents")}
-                className="hidden sm:flex items-center gap-1.5 rounded-xl border border-brand-green-500 bg-white px-3.5 py-2 text-xs font-bold text-brand-green-700 transition-all hover:bg-brand-green-100/60"
+                className="flex w-full items-center justify-center gap-1.5 rounded-xl border border-brand-green-500 bg-white px-3.5 py-2 text-xs font-bold text-brand-green-700 transition-all hover:bg-brand-green-100/60 sm:w-auto sm:shrink-0"
               >
                 Modify Selections
               </button>
@@ -463,7 +463,7 @@ export default function SelectedDocuments() {
             )}
 
             {/* Navigation Buttons (Requirements 13 & 14) */}
-            <div className="flex items-center justify-between rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_2px_12px_rgba(13,37,73,0.06)]">
+            <div className="flex items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_2px_12px_rgba(13,37,73,0.06)]">
               <button
                 type="button"
                 onClick={() => navigate("/government-documents")}

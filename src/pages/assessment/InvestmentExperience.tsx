@@ -196,7 +196,7 @@ export default function InvestmentExperience() {
         }
       `}</style>
       <AssessmentHeader />
-      <main className="relative z-10 mx-auto max-w-7xl px-6 py-6 lg:px-10">
+      <main className="relative z-10 mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-10">
         {/* ─── TOP ROW: Assessment Journey Progress ─── */}
         <AssessmentJourneyProgress
           currentStep={9}
@@ -207,7 +207,7 @@ export default function InvestmentExperience() {
         {/* ─── MAIN CONTENT: Two Columns ─── */}
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-[1fr_360px]">
           {/* LEFT — Form Card */}
-          <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-[0_2px_12px_rgba(13,37,73,0.06)] sm:p-6">
+          <div className="min-w-0 rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_2px_12px_rgba(13,37,73,0.06)] sm:p-6">
             <div className="mb-6">
               <div className="mb-1.5 flex items-center gap-2.5">
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-brand-green-100 text-brand-green-700">
@@ -223,17 +223,17 @@ export default function InvestmentExperience() {
             </div>
 
             {/* Investment Risk Guideline */}
-            <div className="mb-4 rounded-2xl border border-brand-green-200 bg-gradient-to-br from-brand-green-50/80 to-sky-50/50 p-6">
-              <div className="flex items-start gap-4">
-                <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-brand-green-100 text-brand-green-700">
+            <div className="mb-4 rounded-2xl border border-brand-green-200 bg-gradient-to-br from-brand-green-50/80 to-sky-50/50 p-4 sm:p-6">
+              <div className="flex flex-col items-start gap-3 sm:flex-row sm:gap-4">
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-brand-green-100 text-brand-green-700 sm:h-14 sm:w-14">
                   <TrendingUpIcon sx={{ fontSize: 28 }} />
                 </span>
-                <div>
+                <div className="min-w-0">
                   <p className="text-lg font-bold text-navy-950">How much investment risk can you take?</p>
                   <p className="mt-1 text-xs font-medium leading-relaxed text-slate-600">
                     A simple starting point is the <span className="font-bold text-navy-950">100 − Age Rule</span>:
                   </p>
-                  <div className="mt-2 inline-flex items-center gap-2 rounded-lg bg-white px-4 py-2 shadow-sm border border-brand-green-100">
+                  <div className="mt-2 inline-flex flex-wrap items-center gap-2 rounded-lg bg-white px-3.5 py-2 shadow-sm border border-brand-green-100 sm:px-4">
                     <span className="text-xs font-semibold text-slate-600">100 − {userAge > 0 ? userAge : "Your Age"}</span>
                     <span className="text-base font-bold text-navy-950">=</span>
                     <span className="text-xs font-bold text-brand-green-700">{suggestedEquity > 0 ? `${suggestedEquity}%` : "—"}</span>
@@ -448,7 +448,7 @@ export default function InvestmentExperience() {
                   </p>
                 </div>
               </div>
-              <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+              <div className="grid grid-cols-1 gap-3 min-[380px]:grid-cols-2 sm:grid-cols-3">
                 {INVESTMENT_OPTIONS.map((opt) => {
                   const checked = investments.includes(opt);
                   return (
@@ -497,7 +497,7 @@ export default function InvestmentExperience() {
             </div>
 
             {/* Buttons */}
-            <div className="flex items-center justify-between">
+            <div className="flex items-center justify-between gap-3">
               <button
                 type="button"
                 onClick={() => navigate("/insurance")}

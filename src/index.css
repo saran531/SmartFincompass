@@ -24,12 +24,14 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
   font-family: var(--font-sans);
   color: var(--color-navy-950);
   background-color: #ffffff;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -131,6 +133,13 @@ button[class*="rounded-xl"][class*="border-2"][class*="p-4"],
 button[class*="rounded-2xl"][class*="border-2"][class*="p-5"] {
   min-height: 4rem;
   min-width: 6rem;
+}
+
+@media (max-width: 479px) {
+  button[class*="rounded-xl"][class*="border-2"][class*="p-4"],
+  button[class*="rounded-2xl"][class*="border-2"][class*="p-5"] {
+    min-width: 0;
+  }
 }
 
 /* Make radio buttons larger and more visible */

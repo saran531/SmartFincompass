@@ -53,7 +53,7 @@ export default function Footer() {
       <div className="pointer-events-none absolute -top-20 left-1/4 h-64 w-64 rounded-full bg-cyan-500/10 blur-[110px]" />
       <div className="pointer-events-none absolute bottom-0 right-1/4 h-64 w-64 rounded-full bg-brand-green-500/10 blur-[110px]" />
 
-      <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10">
+      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
         <div className="grid grid-cols-1 gap-10 pb-12 sm:grid-cols-2 lg:grid-cols-12 lg:gap-8">
           {/* Brand */}
           <div className="lg:col-span-4">
@@ -146,7 +146,7 @@ export default function Footer() {
                       <p className="text-xs font-semibold uppercase tracking-wider text-slate-400">
                         {item.label}
                       </p>
-                      <p className="mt-0.5 text-sm font-medium break-words text-white transition-colors duration-250 group-hover:text-[#00E676] sm:text-base">
+                      <p className="mt-0.5 text-sm font-medium [overflow-wrap:anywhere] text-white transition-colors duration-250 group-hover:text-[#00E676] sm:text-base">
                         {item.value}
                       </p>
                     </div>

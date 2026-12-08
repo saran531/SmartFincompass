@@ -199,12 +199,12 @@ export default function Pricing() {
           <Leaf className="hidden left-3 top-6 w-14 opacity-60 lg:block xl:w-16" />
           <Leaf className="hidden right-6 bottom-8 w-14 rotate-90 opacity-50 xl:block" />
 
-          <div className="relative z-10 mx-auto grid max-w-7xl gap-12 px-6 py-16 lg:grid-cols-2 lg:items-center lg:gap-14 lg:px-10 lg:py-24">
+          <div className="relative z-10 mx-auto grid max-w-7xl gap-12 px-4 py-14 sm:px-6 sm:py-16 lg:grid-cols-2 lg:items-center lg:gap-14 lg:px-10 lg:py-24">
             <div className="animate-fade-in-up">
               <p className="text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-green-600">
                 Smarter Financial Decisions
               </p>
-              <h1 className="mt-4 text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.1] text-navy-950">
+              <h1 className="mt-4 text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.1] text-navy-950">
                 Choose the Right Plan for Your{" "}
                 <span className="text-brand-green-600">Financial Journey</span>
               </h1>
@@ -255,9 +255,9 @@ export default function Pricing() {
           <Leaf className="hidden left-4 top-4 w-14 opacity-60 md:block xl:w-16" />
           <Leaf className="hidden right-4 top-4 w-14 rotate-90 opacity-60 md:block xl:w-16" />
 
-          <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10">
+          <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
             {/* Segmented Control Toggle */}
-            <div className="flex items-center justify-center gap-3 sm:gap-4">
+            <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
               <div className="inline-flex items-center gap-1 rounded-full border border-navy-950/10 bg-slate-100/90 p-1.5 shadow-inner">
                 <button
                   type="button"
@@ -315,9 +315,9 @@ export default function Pricing() {
                         setSelectedPlan(plan.name);
                       }
                     }}
-                    className={`relative flex flex-col rounded-3xl p-8 transition-all duration-300 cursor-pointer card-hover-effect ${
+                    className={`relative flex flex-col rounded-3xl p-6 sm:p-8 transition-all duration-300 cursor-pointer card-hover-effect ${
                       plan.highlighted
-                        ? "border-2 border-brand-green-400 bg-white shadow-[0_8px_40px_rgba(34,181,115,0.15)] scale-[1.02] lg:scale-105 z-10"
+                        ? "border-2 border-brand-green-400 bg-white shadow-[0_8px_40px_rgba(34,181,115,0.15)] md:scale-[1.02] lg:scale-105 z-10"
                         : isSelected
                         ? "border-2 border-brand-green-500 bg-white shadow-card ring-2 ring-brand-green-500/20 hover:-translate-y-1"
                         : "border border-navy-950/10 bg-white shadow-soft hover:-translate-y-1 hover:border-brand-green-300 hover:shadow-card"
@@ -560,7 +560,7 @@ export default function Pricing() {
               </h2>
             </div>
 
-            <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-5">
+            <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-5">
               {WHY_CARDS.map((c) => (
                 <div
                   key={c.title}
@@ -633,7 +633,7 @@ export default function Pricing() {
                     >
                       <button
                         onClick={() => setFaqOpenIndex(isOpen ? -1 : i)}
-                        className="flex w-full items-center gap-3 px-6 py-5 text-left text-base sm:text-lg font-semibold cursor-pointer focus:outline-none focus:ring-2 focus:ring-brand-green-500/20 rounded-xl"
+                        className="flex w-full items-center gap-3 px-4 py-4 sm:px-6 sm:py-5 text-left text-base sm:text-lg font-semibold cursor-pointer focus:outline-none focus:ring-2 focus:ring-brand-green-500/20 rounded-xl"
                       >
                         <span className={`flex-1 transition-colors duration-300 ${isOpen ? "text-brand-green-700 font-bold" : "text-navy-950 group-hover/faq:text-brand-green-600"}`}>
                           {f.q}
@@ -649,10 +649,10 @@ export default function Pricing() {
                         </span>
                       </button>
                       <div
-                        className={`transition-all duration-300 ease-in-out ${isOpen ? "max-h-48 opacity-100" : "max-h-0 opacity-0"}`}
+                        className={`transition-all duration-300 ease-in-out ${isOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"}`}
                       >
                         {f.a && (
-                          <p className="px-6 pb-5 pt-0 text-sm sm:text-base leading-relaxed text-navy-900/70">
+                          <p className="px-4 pb-4 sm:px-6 sm:pb-5 pt-0 text-sm sm:text-base leading-relaxed text-navy-900/70">
                             {f.a}
                           </p>
                         )}

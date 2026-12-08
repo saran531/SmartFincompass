@@ -214,13 +214,13 @@ export default function Features() {
             className="pointer-events-none absolute right-4 top-1 z-0 hidden w-14 animate-float delay-300 select-none lg:block lg:w-16"
           />
 
-          <div className="relative z-10 mx-auto grid max-w-7xl gap-14 px-6 pb-24 pt-6 lg:grid-cols-12 lg:items-center lg:gap-8 lg:px-10 lg:pb-32">
+          <div className="relative z-10 mx-auto grid max-w-7xl gap-12 px-4 pb-20 pt-4 sm:gap-14 sm:px-6 sm:pb-24 sm:pt-6 lg:grid-cols-12 lg:items-center lg:gap-8 lg:px-10 lg:pb-32">
             {/* ── LEFT: Hero Text Content ── */}
             <div className="animate-fade-in-up lg:col-span-6 xl:col-span-7">
               <p className="text-xs font-bold uppercase tracking-[0.18em] text-brand-green-400 sm:text-sm">
                 Features
               </p>
-              <h1 className="mt-4 text-4xl font-extrabold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl">
+              <h1 className="mt-4 text-3xl font-extrabold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl">
                 Everything You Need for{" "}
                 <span className="bg-gradient-to-r from-[#4ade80] via-[#22b573] to-[#2ee88f] bg-clip-text text-transparent">
                   Financial Wellness
@@ -283,10 +283,10 @@ export default function Features() {
             alt=""
             aria-hidden="true"
             draggable={false}
-            className="pointer-events-none absolute left-2 top-2 z-0 w-14 select-none animate-float sm:w-16 lg:left-5 lg:top-16 lg:w-24 xl:left-10 xl:w-32"
+            className="pointer-events-none absolute left-2 top-2 z-0 hidden w-14 select-none animate-float sm:block sm:w-16 lg:left-5 lg:top-16 lg:w-24 xl:left-10 xl:w-32"
           />
 
-          <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10">
+          <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
             <div className="mx-auto max-w-2xl text-center">
               <p className="text-xs font-bold uppercase tracking-[0.18em] text-brand-green-600 sm:text-sm">
                 Powerful Features
@@ -358,9 +358,9 @@ export default function Features() {
               </div>
             </div>
 
-            <div className="mt-16 grid grid-cols-1 gap-6 md:grid-cols-3">
+            <div className="mt-16 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
               {/* Financial Overview */}
-              <div className="card-hover-effect rounded-3xl border border-white/10 bg-white/[0.06] p-7 shadow-[0_28px_60px_-32px_rgba(0,0,0,0.95)] backdrop-blur-xl transition-all duration-300 hover:-translate-y-2 hover:border-brand-green-400/50 sm:p-8">
+              <div className="card-hover-effect rounded-3xl border border-white/10 bg-white/[0.06] p-6 shadow-[0_28px_60px_-32px_rgba(0,0,0,0.95)] backdrop-blur-xl transition-all duration-300 hover:-translate-y-2 hover:border-brand-green-400/50 sm:p-8">
                 <div className="mb-6 flex items-center gap-3">
                   <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-green-500/20 text-brand-green-400">
                     <InsightsIcon sx={{ fontSize: 20 }} />
@@ -369,7 +369,7 @@ export default function Features() {
                 </div>
                 <div className="space-y-4">
                   {FINANCIAL_OVERVIEW.map((item) => (
-                    <div key={item.label} className="flex items-center justify-between border-b border-white/10 pb-3 last:border-0 last:pb-0">
+                    <div key={item.label} className="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-3 last:border-0 last:pb-0">
                       <span className="text-sm font-medium text-slate-300 sm:text-base">{item.label}</span>
                       <span className={`text-sm font-bold sm:text-base ${item.color === 'text-navy-950' ? 'text-white' : 'text-[#00E676]'}`}>{item.value}</span>
                     </div>
@@ -378,7 +378,7 @@ export default function Features() {
               </div>
 
               {/* Financial Readiness */}
-              <div className="card-hover-effect rounded-3xl border border-white/10 bg-white/[0.06] p-7 shadow-[0_28px_60px_-32px_rgba(0,0,0,0.95)] backdrop-blur-xl transition-all duration-300 hover:-translate-y-2 hover:border-sky-400/50 sm:p-8">
+              <div className="card-hover-effect rounded-3xl border border-white/10 bg-white/[0.06] p-6 shadow-[0_28px_60px_-32px_rgba(0,0,0,0.95)] backdrop-blur-xl transition-all duration-300 hover:-translate-y-2 hover:border-sky-400/50 sm:p-8">
                 <div className="mb-6 flex items-center gap-3">
                   <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-sky-500/20 text-sky-400">
                     <ShieldIcon sx={{ fontSize: 20 }} />
@@ -387,9 +387,9 @@ export default function Features() {
                 </div>
                 <div className="space-y-3">
                   {FINANCIAL_READINESS.map((item) => (
-                    <div key={item.label} className="flex items-center justify-between rounded-xl border border-white/5 bg-white/5 px-4 py-3">
+                    <div key={item.label} className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-white/5 bg-white/5 px-4 py-3">
                       <span className="text-sm font-medium text-slate-300 sm:text-base">{item.label}</span>
-                      <span className={`rounded-full px-3 py-1 text-xs font-semibold sm:text-sm ${item.color}`}>
+                      <span className={`shrink-0 rounded-full px-3 py-1 text-xs font-semibold sm:text-sm ${item.color}`}>
                         {item.status}
                       </span>
                     </div>
@@ -398,7 +398,7 @@ export default function Features() {
               </div>
 
               {/* AI Insights */}
-              <div className="card-hover-effect rounded-3xl border border-white/10 bg-white/[0.06] p-7 shadow-[0_28px_60px_-32px_rgba(0,0,0,0.95)] backdrop-blur-xl transition-all duration-300 hover:-translate-y-2 hover:border-violet-400/50 sm:p-8">
+              <div className="card-hover-effect rounded-3xl border border-white/10 bg-white/[0.06] p-6 shadow-[0_28px_60px_-32px_rgba(0,0,0,0.95)] backdrop-blur-xl transition-all duration-300 hover:-translate-y-2 hover:border-violet-400/50 md:col-span-2 lg:col-span-1 sm:p-8">
                 <div className="mb-6 flex items-center gap-3">
                   <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-violet-500/20 text-violet-400">
                     <AutoAwesomeIcon sx={{ fontSize: 20 }} />
@@ -582,8 +582,8 @@ export default function Features() {
 
         {/* ─── FINAL CTA ─── */}
         <section className="bg-slate-50 py-12 lg:py-16">
-          <div className="mx-auto max-w-7xl px-6 lg:px-10">
-            <div className="relative overflow-hidden rounded-[32px] border border-white/10 bg-gradient-to-r from-[#0a1f3d] via-[#0e2b52] to-[#0a1f3d] px-8 py-16 text-center shadow-[0_35px_70px_-35px_rgba(10,31,61,0.9)] sm:px-16">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
+            <div className="relative overflow-hidden rounded-[32px] border border-white/10 bg-gradient-to-r from-[#0a1f3d] via-[#0e2b52] to-[#0a1f3d] px-5 py-12 text-center shadow-[0_35px_70px_-35px_rgba(10,31,61,0.9)] sm:px-16 sm:py-16">
               {/* Background decoration */}
               <div className="pointer-events-none absolute inset-0 bg-tech-grid-dark opacity-25" />
               <div className="pointer-events-none absolute -left-10 -top-16 h-56 w-56 rounded-full bg-cyan-500/20 blur-[70px]" />
@@ -595,11 +595,11 @@ export default function Features() {
                 alt=""
                 aria-hidden="true"
                 draggable={false}
-                className="pointer-events-none absolute bottom-0 left-4 z-0 w-20 select-none animate-float sm:left-6 sm:w-28 md:w-36 lg:left-10 lg:w-44 xl:w-52"
+                className="pointer-events-none absolute bottom-0 left-4 z-0 hidden w-28 select-none animate-float md:block md:w-36 lg:left-10 lg:w-44 xl:w-52"
               />
 
               {/* Rupee coins decoration — inside card, lower right */}
-              <RupeeCoins className="pointer-events-none absolute bottom-0 right-4 z-0 w-14 select-none animate-float delay-300 sm:right-6 sm:w-20 md:w-24 lg:right-10 lg:w-32 xl:w-36" />
+              <RupeeCoins className="pointer-events-none absolute bottom-0 right-4 z-0 hidden w-20 select-none animate-float delay-300 md:block md:w-24 lg:right-10 lg:w-32 xl:w-36" />
 
               <div className="relative z-10">
                 <h2 className="text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-[40px]">

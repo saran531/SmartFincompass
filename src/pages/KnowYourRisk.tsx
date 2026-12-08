@@ -237,13 +237,13 @@ export default function KnowYourRisk() {
         <div className="pointer-events-none absolute inset-x-0 top-0 h-[700px] bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-brand-green-500/15 via-navy-900/50 to-transparent" />
         <div className="pointer-events-none absolute -top-40 -right-40 h-96 w-96 rounded-full bg-brand-green-500/10 blur-3xl animate-pulse-glow" />
 
-        <div className="relative mx-auto grid max-w-7xl gap-12 px-6 py-16 sm:py-20 lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-10 lg:py-28">
+        <div className="relative mx-auto grid max-w-7xl gap-12 px-4 py-14 sm:px-6 sm:py-20 lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-10 lg:py-28">
           {/* ── LEFT: Hero Text ── */}
           <div className="animate-fade-in-up">
             <p className="section-eyebrow text-brand-green-400">
               Investment Guidance
             </p>
-            <h1 className="mt-4 text-4xl font-extrabold leading-[1.1] text-white sm:text-5xl lg:text-6xl">
+            <h1 className="mt-4 text-3xl font-extrabold leading-[1.1] text-white sm:text-5xl lg:text-6xl">
               Know Your{" "}
               <span className="text-brand-green-400">Risk</span>
             </h1>
@@ -275,7 +275,7 @@ export default function KnowYourRisk() {
 
           {/* ── RIGHT: Risk Meter Visual ── */}
           <div className="animate-fade-in-up delay-200">
-            <div className="rounded-3xl border border-slate-100 bg-white p-6 shadow-[0_28px_60px_-20px_rgba(2,10,30,0.55)] transition-transform duration-300 ease-out hover:rotate-0 motion-reduce:transform-none sm:p-8 lg:-rotate-2">
+            <div className="rounded-3xl border border-slate-100 bg-white p-5 shadow-[0_28px_60px_-20px_rgba(2,10,30,0.55)] transition-transform duration-300 ease-out hover:rotate-0 motion-reduce:transform-none sm:p-8 lg:-rotate-2">
               <div className="flex items-center justify-between gap-4">
                 <span className="flex items-center gap-3">
                   <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-green-100 text-brand-green-600 shadow-sm">
@@ -355,7 +355,7 @@ export default function KnowYourRisk() {
           <div className="pointer-events-none absolute -top-24 -left-24 h-72 w-72 rounded-full bg-brand-green-100/70 blur-3xl" />
           <div className="pointer-events-none absolute right-0 bottom-10 h-64 w-64 rounded-full bg-cyan-100/60 blur-3xl" />
 
-          <div className="relative mx-auto max-w-7xl px-6 py-16 sm:py-20 lg:px-10 lg:py-24">
+          <div className="relative mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:px-10 lg:py-24">
             <Reveal>
               <div className="grid grid-cols-2 items-center gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.7fr)_minmax(0,1fr)] lg:gap-10">
                 <img
@@ -446,7 +446,7 @@ export default function KnowYourRisk() {
           <div className="pointer-events-none absolute top-1/4 -right-28 h-72 w-72 rounded-full bg-brand-green-100/70 blur-3xl" />
           <div className="pointer-events-none absolute bottom-0 -left-24 h-64 w-64 rounded-full bg-emerald-50 blur-3xl" />
 
-          <div className="relative mx-auto max-w-7xl px-6 py-16 sm:py-20 lg:px-10 lg:py-24">
+          <div className="relative mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:px-10 lg:py-24">
             <Reveal>
               <div className="grid grid-cols-2 items-center gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.7fr)_minmax(0,1fr)] lg:gap-10">
                 <img
@@ -505,7 +505,7 @@ export default function KnowYourRisk() {
           {/* Soft decorative accents */}
           <div className="pointer-events-none absolute -top-20 left-1/3 h-72 w-72 rounded-full bg-brand-green-100/60 blur-3xl" />
 
-          <div className="relative mx-auto max-w-7xl px-6 py-16 sm:py-20 lg:px-10 lg:py-24">
+          <div className="relative mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:px-10 lg:py-24">
             <Reveal>
               <div className="grid items-center gap-8 rounded-3xl border border-brand-green-200 bg-gradient-to-br from-brand-green-50 via-brand-green-50 to-white p-7 shadow-[0_8px_30px_rgba(18,128,82,0.10)] sm:p-9 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:gap-12">
                 <div className="flex flex-col gap-5 sm:flex-row sm:items-start sm:gap-6">

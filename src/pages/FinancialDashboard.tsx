@@ -201,8 +201,8 @@ function FinancialOverviewChart() {
   ];
 
   return (
-    <div className="w-full overflow-x-auto">
-      <svg viewBox={`0 0 ${chartW} ${chartH}`} className="w-full min-w-[380px]">
+    <div className="w-full">
+      <svg viewBox={`0 0 ${chartW} ${chartH}`} className="h-auto w-full">
         <defs>
           {series.map((s) => (
             <linearGradient key={s.grad} id={s.grad} x1="0" y1="0" x2="0" y2="1">
@@ -311,7 +311,7 @@ export default function FinancialDashboard() {
               className="absolute inset-0 bg-navy-950/40 backdrop-blur-sm"
               onClick={() => setMobileNavOpen(false)}
             />
-            <div className="absolute left-0 top-0 flex h-full w-[290px] flex-col bg-[#0D2742] p-5 shadow-2xl">
+            <div className="absolute left-0 top-0 flex h-full w-[290px] max-w-[85vw] flex-col bg-[#0D2742] p-5 shadow-2xl">
               <div className="mb-4 flex justify-end">
                 <span
                   role="button"
@@ -350,7 +350,7 @@ export default function FinancialDashboard() {
 
           {/* ─── EMPTY STATE ─── */}
           {!isAssessmentCompleted && (
-            <div className="rounded-[24px] border border-white bg-white/90 p-10 shadow-[0_10px_40px_-20px_rgba(13,37,73,0.25)] backdrop-blur">
+            <div className="rounded-[24px] border border-white bg-white/90 p-6 shadow-[0_10px_40px_-20px_rgba(13,37,73,0.25)] backdrop-blur sm:p-10">
               <div className="mx-auto max-w-2xl text-center">
                 <span className="mx-auto flex h-20 w-20 items-center justify-center rounded-3xl bg-gradient-to-br from-brand-green-50 to-sky-50 shadow-inner">
                   <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#189a63" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
@@ -384,7 +384,7 @@ export default function FinancialDashboard() {
           {isAssessmentCompleted && (
             <>
               {/* ─── Metric Cards (Row 1) ─── */}
-              <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
                 {/* Financial Health Score */}
                 <div className="card-hover-effect rounded-[20px] border border-slate-200/70 bg-white p-5 shadow-[0_6px_24px_-10px_rgba(13,37,73,0.12)]">
                   <div className="mb-4 flex items-center justify-between gap-2">
@@ -484,7 +484,7 @@ export default function FinancialDashboard() {
               </div>
 
               {/* ─── Metric Cards (Row 2) ─── */}
-              <div className="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="mt-4 grid grid-cols-1 gap-4 sm:mt-5 sm:grid-cols-2 xl:grid-cols-4">
                 {/* Debt Ratio */}
                 <div className="card-hover-effect rounded-[20px] border border-slate-200/70 bg-white p-5 shadow-[0_6px_24px_-10px_rgba(13,37,73,0.12)]">
                   <div className="mb-4 flex items-center justify-between gap-2">
@@ -576,9 +576,9 @@ export default function FinancialDashboard() {
               </div>
 
               {/* ─── Financial Overview + Asset Allocation ─── */}
-              <div className="mt-7 grid grid-cols-1 gap-6 lg:grid-cols-[1fr_400px]">
+              <div className="mt-7 grid grid-cols-1 gap-6 xl:grid-cols-[1fr_400px]">
                 {/* Financial Overview */}
-                <div className="card-hover-effect rounded-[22px] border border-slate-200/70 bg-white p-6 shadow-[0_6px_24px_-10px_rgba(13,37,73,0.12)]">
+                <div className="card-hover-effect min-w-0 rounded-[22px] border border-slate-200/70 bg-white p-4 shadow-[0_6px_24px_-10px_rgba(13,37,73,0.12)] sm:p-6">
                   <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
                     <div className="flex items-center gap-3">
                       <IconTile className="h-10 w-10 bg-blue-50 text-blue-600">
@@ -621,7 +621,7 @@ export default function FinancialDashboard() {
                 </div>
 
                 {/* Asset Allocation */}
-                <div className="card-hover-effect rounded-[22px] border border-slate-200/70 bg-white p-6 shadow-[0_6px_24px_-10px_rgba(13,37,73,0.12)]">
+                <div className="card-hover-effect min-w-0 rounded-[22px] border border-slate-200/70 bg-white p-4 shadow-[0_6px_24px_-10px_rgba(13,37,73,0.12)] sm:p-6">
                   <div className="mb-5 flex items-center gap-3">
                     <IconTile className="h-10 w-10 bg-amber-50 text-amber-500">
                       <TrackChangesIcon sx={{ fontSize: 20 }} />
@@ -782,8 +782,8 @@ export default function FinancialDashboard() {
               </div>
 
               {/* ─── Financial Summary ─── */}
-              <div className="card-hover-effect mt-6 rounded-[22px] border border-slate-200/70 bg-white p-6 shadow-[0_6px_24px_-10px_rgba(13,37,73,0.12)]">
-                <div className="mb-5 flex items-center justify-between gap-3">
+              <div className="card-hover-effect mt-6 rounded-[22px] border border-slate-200/70 bg-white p-4 shadow-[0_6px_24px_-10px_rgba(13,37,73,0.12)] sm:p-6">
+                <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
                   <div className="flex items-center gap-3">
                     <IconTile className="h-10 w-10 bg-blue-50 text-blue-600">
                       <DescriptionIcon sx={{ fontSize: 20 }} />
@@ -809,19 +809,19 @@ export default function FinancialDashboard() {
                     ].map((row) => (
                       <div
                         key={row.label}
-                        className="flex items-center justify-between gap-3 border-b border-slate-100 py-3 last:border-0 last:pb-0"
+                        className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 py-3 last:border-0 last:pb-0 sm:gap-3"
                       >
-                        <span className="flex min-w-0 items-center gap-3">
+                        <span className="flex min-w-0 items-center gap-2.5 sm:gap-3">
                           <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl ${row.iconBg}`}>
                             {row.icon}
                           </span>
-                          <span className="truncate text-sm font-bold text-navy-950 sm:text-base">{row.label}</span>
+                          <span className="text-sm font-bold text-navy-950 sm:text-base">{row.label}</span>
                         </span>
                         <span className={`whitespace-nowrap text-sm font-bold sm:text-base ${row.color}`}>{row.value}</span>
                       </div>
                     ))}
                   </div>
-                  <div className="flex items-center gap-6">
+                  <div className="flex flex-col items-center gap-4 min-[420px]:flex-row min-[420px]:justify-center sm:gap-6">
                     <DonutChart
                       segments={[
                         { color: "#22b573", pct: 0.757 },

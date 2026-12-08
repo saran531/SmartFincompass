@@ -485,7 +485,7 @@ export default function ReviewSubmit() {
         }
       `}</style>
       <AssessmentHeader />
-      <main className="relative z-10 mx-auto max-w-7xl px-6 py-6 lg:px-10">
+      <main className="relative z-10 mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-10">
         {/* ─── TOP ROW: Assessment Journey Progress ─── */}
         <AssessmentJourneyProgress
           currentStep={12}
@@ -528,10 +528,10 @@ export default function ReviewSubmit() {
               key={card.key}
               className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition-shadow hover:shadow-md"
             >
-              <div className="mb-3 flex items-start justify-between">
-                <div className="flex items-center gap-3">
+              <div className="mb-3 flex items-start justify-between gap-2">
+                <div className="flex min-w-0 items-center gap-3">
                   <span
-                    className={`flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl ${card.iconColor}`}
+                    className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl sm:h-14 sm:w-14 ${card.iconColor}`}
                   >
                     {card.icon}
                   </span>
@@ -542,7 +542,7 @@ export default function ReviewSubmit() {
                 <button
                   type="button"
                   onClick={() => navigate(card.editRoute)}
-                  className="flex items-center gap-1.5 rounded-lg border-2 border-brand-green-600 bg-white px-3 py-1.5 text-xs font-bold text-brand-green-700 transition-all hover:bg-brand-green-50"
+                  className="flex shrink-0 items-center gap-1.5 rounded-lg border-2 border-brand-green-600 bg-white px-3 py-1.5 text-xs font-bold text-brand-green-700 transition-all hover:bg-brand-green-50"
                 >
                   <EditIcon sx={{ fontSize: 14 }} />
                   Edit
@@ -552,7 +552,7 @@ export default function ReviewSubmit() {
                 {card.items.map((item, idx) => (
                   <li
                     key={idx}
-                    className="flex items-center justify-between gap-3 text-sm"
+                    className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-sm"
                   >
                     <span className="flex min-w-0 items-center gap-2.5">
                       <span className="flex h-[18px] w-[18px] shrink-0 items-center justify-center">
@@ -560,8 +560,8 @@ export default function ReviewSubmit() {
                       </span>
                       <span className="truncate text-slate-600 font-medium">{item.label}:</span>
                     </span>
-                    <span className="flex items-center justify-end gap-1.5 text-right">
-                      <span className="font-bold text-navy-950">
+                    <span className="flex min-w-0 items-center justify-end gap-1.5 text-right">
+                      <span className="[overflow-wrap:anywhere] font-bold text-navy-950">
                         {item.value}
                       </span>
                       {item.check && (
@@ -579,8 +579,8 @@ export default function ReviewSubmit() {
         </div>
 
         {/* ─── Declaration Section ─── */}
-        <div className="mt-4 rounded-2xl border border-brand-green-300 bg-brand-green-50/60 p-5 shadow-xs">
-          <div className="flex items-start gap-4">
+        <div className="mt-4 rounded-2xl border border-brand-green-300 bg-brand-green-50/60 p-4 shadow-xs sm:p-5">
+          <div className="flex flex-col items-start gap-3 sm:flex-row sm:gap-4">
             <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-brand-green-100">
               <VerifiedUserIcon
                 sx={{ fontSize: 24 }}

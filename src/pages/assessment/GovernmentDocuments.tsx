@@ -546,7 +546,7 @@ export default function GovernmentDocuments() {
         }
       `}</style>
       <AssessmentHeader />
-      <main className="relative z-10 mx-auto max-w-7xl px-6 py-6 lg:px-10">
+      <main className="relative z-10 mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-10">
         {/* ─── TOP ROW: Assessment Journey Progress ─── */}
         <AssessmentJourneyProgress
           currentStep={11}
@@ -557,7 +557,7 @@ export default function GovernmentDocuments() {
         {/* ─── MAIN CONTENT: Two Columns ─── */}
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-[1fr_360px]">
           {/* LEFT — Document Checklist */}
-          <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-[0_2px_12px_rgba(13,37,73,0.06)] sm:p-6">
+          <div className="min-w-0 rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_2px_12px_rgba(13,37,73,0.06)] sm:p-6">
             <div className="mb-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 border-b border-slate-200 pb-4">
               <div>
                 <div className="mb-1.5 flex items-center gap-2.5">
@@ -604,8 +604,8 @@ export default function GovernmentDocuments() {
             </div>
 
             {/* Document Readiness Card */}
-            <div className="mt-6 rounded-xl border border-brand-green-300 bg-brand-green-50/60 p-5 shadow-xs">
-              <div className="flex items-center justify-between">
+            <div className="mt-6 rounded-xl border border-brand-green-300 bg-brand-green-50/60 p-4 shadow-xs sm:p-5">
+              <div className="flex flex-wrap items-center justify-between gap-4">
                 <div className="flex items-center gap-3">
                   <span className="flex h-12 w-12 items-center justify-center rounded-full bg-brand-green-100">
                     <ShieldIcon
@@ -627,7 +627,7 @@ export default function GovernmentDocuments() {
             </div>
 
             {/* Buttons */}
-            <div className="mt-4 flex items-center justify-between">
+            <div className="mt-4 flex items-center justify-between gap-3">
               <button
                 type="button"
                 onClick={() => navigate("/financial-goals")}
@@ -662,14 +662,14 @@ export default function GovernmentDocuments() {
                 Document Availability Status
               </h3>
 
-              <div className="flex items-center gap-6">
+              <div className="flex flex-col items-center gap-5 sm:flex-row lg:flex-col xl:flex-row">
                 <AvailabilityStatusDonut
                   available={availableCount}
                   notAvailable={notAvailableCount}
                   unanswered={unansweredCount}
                   total={total}
                 />
-                <div className="flex-1 space-y-3">
+                <div className="w-full flex-1 space-y-3">
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-2">
                       <span className="h-3 w-3 rounded-full bg-brand-green-500" />

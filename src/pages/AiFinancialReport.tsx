@@ -1,7 +1,9 @@
 import { useState } from "react";
-import FinancialSidebar from "../components/FinancialSidebar";
+import FinancialSidebar, { FinancialSidebarContent } from "../components/FinancialSidebar";
 import financialFuture from "../Assets/images/FinancialFuture.png";
 import AssessmentHeader from "../components/AssessmentHeader";
+import MenuIcon from "@mui/icons-material/Menu";
+import CloseIcon from "@mui/icons-material/Close";
 import TrendingUpIcon from "@mui/icons-material/TrendingUp";
 import DownloadIcon from "@mui/icons-material/Download";
 import CheckCircleIcon from "@mui/icons-material/CheckCircle";
@@ -211,8 +213,8 @@ function FinancialOverviewChart() {
     `${line(data)} L${toX(data.length - 1)},${toY(0)} L${toX(0)},${toY(0)} Z`;
 
   return (
-    <div className="w-full overflow-x-auto">
-      <svg viewBox={`0 0 ${chartW} ${chartH}`} className="w-full min-w-[380px]">
+    <div className="w-full">
+      <svg viewBox={`0 0 ${chartW} ${chartH}`} className="h-auto w-full">
         <defs>
           <linearGradient id="ovIncome" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0%" stopColor="#22b573" stopOpacity="0.28" />
@@ -305,6 +307,7 @@ function SectionTitle({
 
 export default function AiFinancialReport() {
   const [timeFilter, setTimeFilter] = useState("6M");
+  const [mobileNavOpen, setMobileNavOpen] = useState(false);
 
   const metrics = [
     { label: "Investment Readiness", value: "72 / 100", status: "Moderate", icon: <AutoGraphIcon sx={{ fontSize: 18 }} />, iconColor: "bg-purple-50 text-purple-600", statusColor: "text-purple-600 font-bold", chart: <MiniBars color="#a855f7" /> },
@@ -348,20 +351,54 @@ export default function AiFinancialReport() {
           />
         </div>
 
+        {/* ─── MOBILE DRAWER ─── */}
+        {mobileNavOpen && (
+          <div className="fixed inset-0 z-[70] lg:hidden">
+            <div
+              className="absolute inset-0 bg-navy-950/40 backdrop-blur-sm"
+              onClick={() => setMobileNavOpen(false)}
+            />
+            <div className="absolute left-0 top-0 flex h-full w-[290px] max-w-[85vw] flex-col bg-[#0D2742] p-5 shadow-2xl">
+              <div className="mb-4 flex justify-end">
+                <span
+                  role="button"
+                  aria-label="Close menu"
+                  tabIndex={0}
+                  className="grid h-9 w-9 shrink-0 cursor-pointer place-items-center rounded-xl text-white transition-colors hover:bg-white/10"
+                  onClick={() => setMobileNavOpen(false)}
+                >
+                  <CloseIcon />
+                </span>
+              </div>
+              <FinancialSidebarContent onNavigate={() => setMobileNavOpen(false)} />
+            </div>
+          </div>
+        )}
+
         <main className="min-w-0 flex-1 lg:overflow-y-auto">
           {/* ─── Report Header ─── */}
           <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
-            <div className="min-w-0">
-              <h1 className="text-[26px] font-extrabold leading-tight tracking-tight text-navy-950 sm:text-[32px] lg:text-[40px]">
-                Personalized{" "}
-                <span className="italic text-brand-green-600">Financial</span>{" "}
-                Readiness Report
-                <AutoAwesomeIcon sx={{ fontSize: 24 }} className="ml-1.5 inline align-middle text-sky-400" />
-                <AutoAwesomeIcon sx={{ fontSize: 14 }} className="ml-1 inline align-middle text-brand-green-400" />
-              </h1>
-              <p className="mt-2.5 text-base font-medium leading-relaxed text-slate-700 sm:text-lg">
-                Your AI-powered financial analysis and personalized roadmap to financial freedom.
-              </p>
+            <div className="flex min-w-0 items-start gap-3">
+              <button
+                type="button"
+                onClick={() => setMobileNavOpen(true)}
+                aria-label="Open menu"
+                className="mt-0.5 grid h-11 w-11 shrink-0 cursor-pointer place-items-center rounded-2xl border border-slate-200 bg-white text-navy-950 shadow-sm transition-all hover:bg-slate-50 lg:hidden"
+              >
+                <MenuIcon />
+              </button>
+              <div className="min-w-0">
+                <h1 className="text-[24px] font-extrabold leading-tight tracking-tight text-navy-950 sm:text-[32px] lg:text-[40px]">
+                  Personalized{" "}
+                  <span className="italic text-brand-green-600">Financial</span>{" "}
+                  Readiness Report
+                  <AutoAwesomeIcon sx={{ fontSize: 24 }} className="ml-1.5 inline align-middle text-sky-400" />
+                  <AutoAwesomeIcon sx={{ fontSize: 14 }} className="ml-1 inline align-middle text-brand-green-400" />
+                </h1>
+                <p className="mt-2.5 text-base font-medium leading-relaxed text-slate-700 sm:text-lg">
+                  Your AI-powered financial analysis and personalized roadmap to financial freedom.
+                </p>
+              </div>
             </div>
             <div className="flex shrink-0 flex-col items-start gap-1.5 sm:items-end">
               <button className="flex h-11 cursor-pointer items-center gap-2 rounded-xl border-2 border-brand-green-500 bg-white px-5 text-[15px] font-bold text-brand-green-700 transition-all duration-200 hover:bg-brand-green-500 hover:text-white hover:shadow-[0_8px_20px_-8px_rgba(24,154,99,0.6)] active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green-500">
@@ -386,7 +423,7 @@ export default function AiFinancialReport() {
 
               <div className="flex flex-col gap-8 xl:flex-row">
                 {/* Score area: ring + explanation + improvement badge */}
-                <div className="flex flex-col items-center gap-6 text-center sm:flex-row sm:items-center sm:justify-center sm:text-left xl:w-[340px] xl:shrink-0 xl:flex-col xl:justify-start xl:text-center">
+                <div className="flex flex-col items-center gap-6 text-center sm:flex-row sm:items-center sm:justify-center sm:text-left xl:w-[300px] xl:shrink-0 xl:flex-col xl:justify-start xl:text-center">
                   <div className="relative shrink-0">
                     <GaugeChart value={78} max={100} color="#22b573" bgColor="#eef1f6" size={170} />
                     <div className="absolute inset-0 flex flex-col items-center justify-center">
@@ -418,7 +455,7 @@ export default function AiFinancialReport() {
 
                 {/* Metric cards: responsive grid, no absolute overlays */}
                 <div className="min-w-0 flex-1">
-                  <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
+                  <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-4 xl:grid-cols-2 2xl:grid-cols-4">
                     {metrics.map((m) => (
                       <div
                         key={m.label}
@@ -446,7 +483,7 @@ export default function AiFinancialReport() {
           </div>
 
           {/* ─── Financial Overview + Investment Allocation ─── */}
-          <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-[1fr_380px]">
+          <div className="mt-6 grid grid-cols-1 gap-6 xl:grid-cols-[1fr_380px]">
             {/* Financial Overview */}
             <div className={`min-w-0 ${CARD}`}>
               <div className="p-5 sm:p-6">
@@ -554,7 +591,7 @@ export default function AiFinancialReport() {
           </div>
 
           {/* ─── Strengths + Weaknesses + Recommendations ─── */}
-          <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-3">
+          <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-3 lg:grid-cols-2 xl:grid-cols-3">
             {/* Strengths */}
             <div className={`card-hover-effect relative overflow-hidden bg-gradient-to-br from-white via-white to-brand-green-50/50 p-5 sm:p-6 ${CARD}`}>
               <div aria-hidden="true" className="pointer-events-none absolute -bottom-16 -right-12 h-40 w-40 rounded-full bg-brand-green-100/60 blur-2xl" />
@@ -686,8 +723,8 @@ export default function AiFinancialReport() {
             />
             <div className="relative">
               {/* Dashed timeline connector */}
-              <div className="absolute left-[6%] right-[6%] top-8 hidden border-t-2 border-dashed border-slate-300 lg:block" />
-              <div className="grid grid-cols-1 gap-9 sm:grid-cols-2 lg:grid-cols-5 lg:gap-6">
+              <div className="absolute left-[6%] right-[6%] top-8 hidden border-t-2 border-dashed border-slate-300 xl:block" />
+              <div className="grid grid-cols-1 gap-9 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 lg:gap-6">
                 {[
                   {
                     period: "0 - 3 Months",

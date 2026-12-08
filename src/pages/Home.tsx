@@ -340,7 +340,7 @@ function ScoreGauge({ score, showGood = true }: { score: number; showGood?: bool
   const progress = (score / 100) * circumference;
 
   return (
-    <div className="relative mx-auto flex h-[150px] w-[200px] items-end justify-center">
+    <div className="relative mx-auto flex h-[150px] w-[200px] max-w-full items-end justify-center">
       <svg viewBox="0 0 180 100" className="h-full w-full overflow-visible">
         <path
           d="M 20 100 A 70 70 0 0 1 160 100"
@@ -485,7 +485,7 @@ export default function Home() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50 font-sans text-navy-950 selection:bg-brand-green-500 selection:text-white overflow-x-hidden w-full max-w-full">
+    <div className="min-h-screen bg-slate-50 font-sans text-navy-950 selection:bg-brand-green-500 selection:text-white overflow-x-clip w-full max-w-full">
       <main>
         {/* ─── HERO ─── */}
         <section
@@ -510,7 +510,7 @@ export default function Home() {
             className="pointer-events-none absolute right-4 top-1 z-0 hidden w-14 animate-float delay-300 select-none lg:block lg:w-16"
           />
 
-          <div className="relative z-10 mx-auto grid max-w-7xl gap-14 px-6 pb-24 pt-6 lg:grid-cols-12 lg:items-center lg:gap-8 lg:px-10 lg:pb-32">
+          <div className="relative z-10 mx-auto grid max-w-7xl gap-12 px-4 pb-20 pt-4 sm:gap-14 sm:px-6 sm:pb-24 sm:pt-6 lg:grid-cols-12 lg:items-center lg:gap-8 lg:px-10 lg:pb-32">
             <div className="animate-fade-in-up lg:col-span-6 xl:col-span-7">
               <div className="mb-6 inline-flex items-center gap-2.5 rounded-full border border-brand-green-400/30 bg-brand-green-500/15 px-4 py-2 backdrop-blur-md">
                 <span className="h-2 w-2 rounded-full bg-[#00E676] animate-pulse" />
@@ -533,10 +533,10 @@ export default function Home() {
                 financial roadmap.
               </p>
 
-              <div className="mt-10 flex flex-wrap items-center gap-4">
+              <div className="mt-8 flex flex-col items-stretch gap-3 sm:mt-10 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
                 <Link
                   to="/login"
-                  className="group/btn btn-hover-effect inline-flex items-center gap-2.5 rounded-xl bg-gradient-to-r from-[#189a63] to-[#22b573] px-7 py-4 text-base font-semibold text-white shadow-[0_18px_40px_-14px_rgba(34,181,115,0.7)] transition-all duration-250 hover:brightness-110 cursor-pointer"
+                  className="group/btn btn-hover-effect inline-flex items-center justify-center gap-2.5 rounded-xl bg-gradient-to-r from-[#189a63] to-[#22b573] px-6 py-3.5 text-base font-semibold text-white shadow-[0_18px_40px_-14px_rgba(34,181,115,0.7)] transition-all duration-250 hover:brightness-110 cursor-pointer sm:px-7 sm:py-4"
                 >
                   Start Assessment
                   <ArrowForwardIcon
@@ -544,7 +544,7 @@ export default function Home() {
                     className="transition-transform duration-250 group-hover/btn:translate-x-1"
                   />
                 </Link>
-                <button className="group/btn btn-hover-effect inline-flex items-center gap-2.5 rounded-xl border border-white/25 bg-white/10 px-7 py-4 text-base font-semibold text-white backdrop-blur-md transition-all duration-250 hover:border-white/50 hover:bg-white/15 cursor-pointer">
+                <button className="group/btn btn-hover-effect inline-flex items-center justify-center gap-2.5 rounded-xl border border-white/25 bg-white/10 px-6 py-3.5 text-base font-semibold text-white backdrop-blur-md transition-all duration-250 hover:border-white/50 hover:bg-white/15 cursor-pointer sm:px-7 sm:py-4">
                   <PlayCircleIcon
                     fontSize="small"
                     className="transition-transform duration-250 group-hover/btn:scale-110"
@@ -593,7 +593,7 @@ export default function Home() {
               />
 
               {/* Rupee coins decoration */}
-              <RupeeCoins className="absolute -bottom-20 -right-6 z-20 block w-24 animate-float delay-300 lg:-bottom-24 lg:-right-10 lg:w-32" />
+              <RupeeCoins className="absolute -bottom-10 right-1 z-20 block w-16 animate-float delay-300 sm:-bottom-16 sm:-right-4 sm:w-24 lg:-bottom-24 lg:-right-10 lg:w-32" />
 
               {/* Bank glass bubble on the card corner */}
               <GlassBubble className="absolute -left-6 -top-6 z-20 hidden h-14 w-14 text-cyan-300 lg:grid">
@@ -605,7 +605,7 @@ export default function Home() {
 
               {/* Main Premium White Dashboard Card (one-time 360° entrance spin) */}
               <div
-                className="relative z-10 rounded-[28px] border border-slate-200/80 bg-white p-6 shadow-[0_45px_90px_-35px_rgba(0,0,0,0.9)] ring-1 ring-black/5 sm:p-8"
+                className="relative z-10 rounded-[28px] border border-slate-200/80 bg-white p-4 shadow-[0_45px_90px_-35px_rgba(0,0,0,0.9)] ring-1 ring-black/5 sm:p-8"
                 style={{
                   transform: cardEntered
                     ? "perspective(1200px) rotateX(0deg) rotateY(0deg) translateY(0px) scale(1)"
@@ -671,7 +671,7 @@ export default function Home() {
                   <p className="mb-3 text-xs font-semibold text-slate-600">
                     Recommended Actions
                   </p>
-                  <div className="grid grid-cols-2 gap-2.5">
+                  <div className="grid grid-cols-1 gap-2.5 min-[390px]:grid-cols-2">
                     {ROADMAP.map((item, i) => {
                       const isActive = activeRoadmap === i;
                       return (
@@ -717,7 +717,7 @@ export default function Home() {
                   </div>
                 </div>
 
-                <div className="mt-6 flex items-center justify-between border-t border-slate-200 pt-5">
+                <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-slate-200 pt-5">
                   <div>
                     <p className="text-xs font-medium text-slate-500">
                       Potential Wealth in 5 Years
@@ -773,7 +773,7 @@ export default function Home() {
             className="pointer-events-none absolute right-3 top-6 z-0 hidden w-24 select-none animate-float drop-shadow lg:block xl:w-32"
           />
 
-          <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10">
+          <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
             <div className="mx-auto max-w-2xl text-center">
               <p className="text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-[#189a63]">
                 FEATURES
@@ -801,7 +801,7 @@ export default function Home() {
               />
             </div>
 
-            <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-5">
+            <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-5">
               {FEATURES.map((f, i) => {
                 const isActive = activeFeature === i;
                 return (
@@ -866,7 +866,7 @@ export default function Home() {
             className="pointer-events-none absolute right-4 top-6 z-0 w-14 select-none animate-float sm:right-8 sm:top-10 sm:w-[68px] lg:right-12 lg:top-12 lg:w-28"
           />
 
-          <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10">
+          <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
             <div className="mx-auto max-w-2xl text-center">
               <span className="inline-block rounded-full border border-brand-green-500/30 bg-brand-green-500/10 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-[#00E676]">
                 HOW IT WORKS
@@ -941,7 +941,7 @@ export default function Home() {
             className="pointer-events-none absolute left-3 top-10 z-0 hidden w-28 select-none animate-float drop-shadow lg:block xl:w-36"
           />
 
-          <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10">
+          <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
             <div className="mx-auto max-w-2xl text-center">
               <p className="text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-[#189a63]">
                 BENEFITS
@@ -960,7 +960,7 @@ export default function Home() {
               />
             </div>
 
-            <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-5">
+            <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-5">
               {BENEFITS.map((b, i) => {
                 const isActive = activeBenefit === i;
                 return (
@@ -1023,7 +1023,7 @@ export default function Home() {
             className="pointer-events-none absolute left-3 top-8 z-0 hidden w-24 select-none animate-float drop-shadow lg:block xl:w-32"
           />
 
-          <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10">
+          <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
             <div className="mx-auto max-w-2xl text-center">
               <span className="inline-block rounded-full border border-brand-green-500/25 bg-brand-green-500/10 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-[#00E676]">
                 TESTIMONIALS
@@ -1161,7 +1161,7 @@ export default function Home() {
           <div className="pointer-events-none absolute left-10 top-20 h-72 w-72 rounded-full bg-cyan-500/5 blur-[100px] z-0" />
           <div className="pointer-events-none absolute bottom-10 right-10 h-72 w-72 rounded-full bg-brand-green-500/5 blur-[100px] z-0" />
 
-          <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10">
+          <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
             <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-2">
               {/* FAQ Left Column */}
               <div className="relative">
@@ -1247,7 +1247,7 @@ export default function Home() {
               </div>
 
               {/* Contact Us Right Column */}
-              <div className="relative overflow-hidden rounded-3xl border border-slate-200/80 bg-white p-6 shadow-[0_20px_60px_-32px_rgba(13,37,73,0.45)] sm:p-10">
+              <div className="relative overflow-hidden rounded-3xl border border-slate-200/80 bg-white p-5 shadow-[0_20px_60px_-32px_rgba(13,37,73,0.45)] sm:p-10">
                 <div className="pointer-events-none absolute -bottom-16 -right-16 h-56 w-56 rounded-full bg-brand-green-500/10 blur-[60px]" />
                 <div className="pointer-events-none absolute -left-16 -top-16 h-48 w-48 rounded-full bg-cyan-500/10 blur-[60px]" />
 
@@ -1264,9 +1264,9 @@ export default function Home() {
                       <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-brand-green-100 text-[#189a63] transition-transform group-hover:scale-110">
                         <EmailIcon fontSize="small" />
                       </span>
-                      <div>
+                      <div className="min-w-0">
                         <p className="text-xs font-semibold text-slate-500">Email Us</p>
-                        <p className="text-sm font-bold break-words text-navy-950 sm:text-base">
+                        <p className="text-sm font-bold [overflow-wrap:anywhere] text-navy-950 sm:text-base">
                           support@smartfincompass.com
                         </p>
                       </div>
@@ -1324,8 +1324,8 @@ export default function Home() {
           <div className="pointer-events-none absolute left-1/4 top-0 h-64 w-64 rounded-full bg-brand-green-500/10 blur-[110px]" />
           <div className="pointer-events-none absolute bottom-0 right-1/4 h-64 w-64 rounded-full bg-cyan-500/10 blur-[110px]" />
 
-          <div className="relative mx-auto max-w-7xl px-6 lg:px-10">
-            <div className="relative overflow-hidden rounded-[28px] border border-white/10 bg-gradient-to-r from-[#0a1f3d] via-[#0e2b52] to-[#0a1f3d] p-8 text-white shadow-[0_35px_70px_-35px_rgba(10,31,61,0.9)] sm:p-12">
+          <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
+            <div className="relative overflow-hidden rounded-[28px] border border-white/10 bg-gradient-to-r from-[#0a1f3d] via-[#0e2b52] to-[#0a1f3d] p-5 text-white shadow-[0_35px_70px_-35px_rgba(10,31,61,0.9)] sm:p-12">
               {/* Background decoration */}
               <img
                 src={newsletterBg}

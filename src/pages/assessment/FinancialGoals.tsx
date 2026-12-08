@@ -268,7 +268,7 @@ export default function FinancialGoals() {
         }
       `}</style>
       <AssessmentHeader />
-      <main className="relative z-10 mx-auto max-w-7xl px-6 py-6 lg:px-10">
+      <main className="relative z-10 mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-10">
         {/* ─── TOP ROW: Assessment Journey Progress ─── */}
         <AssessmentJourneyProgress
           currentStep={10}
@@ -279,7 +279,7 @@ export default function FinancialGoals() {
         {/* ─── MAIN CONTENT: Two Columns ─── */}
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-[1fr_360px]">
           {/* LEFT — Form Card */}
-          <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-[0_2px_12px_rgba(13,37,73,0.06)] sm:p-6">
+          <div className="min-w-0 rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_2px_12px_rgba(13,37,73,0.06)] sm:p-6">
             {/* ── Select Your Financial Goals ── */}
             <div className="mb-4">
               <div className="mb-1.5 flex items-center gap-2.5">
@@ -294,7 +294,7 @@ export default function FinancialGoals() {
                 Choose the goals that are important to you
               </p>
 
-              <div className="mt-5 grid grid-cols-2 gap-4 sm:grid-cols-4">
+              <div className="mt-5 grid grid-cols-1 gap-3 min-[360px]:grid-cols-2 sm:grid-cols-4 sm:gap-4">
                 {GOALS.map((goal) => {
                   const selected = selectedGoals.includes(goal.key);
                   return (
@@ -302,7 +302,7 @@ export default function FinancialGoals() {
                       key={goal.key}
                       type="button"
                       onClick={() => toggleGoal(goal.key)}
-                      className={`option-card-interactive flex flex-col items-center gap-3 rounded-2xl border-2 p-5 text-center cursor-pointer transition-all duration-200 ${
+                      className={`option-card-interactive flex flex-col items-center gap-3 rounded-2xl border-2 p-4 text-center cursor-pointer transition-all duration-200 sm:p-5 ${
                         selected
                           ? "selected border-brand-green-500 bg-brand-green-50/80 shadow-xs"
                           : "border-slate-300 bg-white"
@@ -371,7 +371,7 @@ export default function FinancialGoals() {
                       onDragStart={() => handleDragStart(idx)}
                       onDragOver={(e) => handleDragOver(e, idx)}
                       onDragEnd={handleDragEnd}
-                      className={`flex items-center gap-4 rounded-xl border border-slate-200/90 bg-white p-4 transition-all duration-200 ${
+                      className={`flex items-center gap-2.5 rounded-xl border border-slate-200/90 bg-white p-3 transition-all duration-200 sm:gap-4 sm:p-4 ${
                         dragIdx === idx
                           ? "opacity-50 shadow-md"
                           : "hover:shadow-md hover:border-brand-green-300 hover:bg-brand-green-50/20"
@@ -386,7 +386,7 @@ export default function FinancialGoals() {
                         {idx + 1}
                       </span>
                       <span
-                        className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-xl ${goal.color}`}
+                        className={`hidden min-[380px]:flex h-10 w-10 shrink-0 items-center justify-center rounded-xl sm:h-12 sm:w-12 ${goal.color}`}
                       >
                         {goal.icon}
                       </span>
@@ -410,7 +410,7 @@ export default function FinancialGoals() {
             </div>
 
             {/* ── Buttons ── */}
-            <div className="flex items-center justify-between">
+            <div className="flex items-center justify-between gap-3">
               <button
                 type="button"
                 onClick={() => navigate("/investment-experience")}
@@ -471,7 +471,7 @@ export default function FinancialGoals() {
                       </div>
                       {/* Content */}
                       <div
-                        className={`flex flex-1 items-start justify-between pb-6 ${
+                        className={`flex flex-1 flex-wrap items-start justify-between gap-2 pb-6 ${
                           idx === selectedGoals.length - 1 ? "pb-0" : ""
                         }`}
                       >

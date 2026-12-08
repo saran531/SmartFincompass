@@ -24,16 +24,16 @@ export default function BrandLockup({
   }
 
   return (
-    <span className="flex items-center gap-2.5 sm:gap-3">
+    <span className="flex items-center gap-2 sm:gap-3">
       <img
         src={logoImg}
         alt="SmartFin Compass logo"
-        className="h-12 w-12 shrink-0 object-contain transition-transform duration-300 group-hover:scale-105 sm:h-[60px] sm:w-[60px]"
+        className="h-10 w-10 shrink-0 object-contain transition-transform duration-300 group-hover:scale-105 min-[375px]:h-11 min-[375px]:w-11 sm:h-[60px] sm:w-[60px]"
       />
       <img
         src={textImg}
         alt="SmartFin Compass"
-        className="h-auto w-[112px] shrink-0 object-contain sm:w-[140px]"
+        className="h-auto w-[96px] shrink-0 object-contain min-[375px]:w-[112px] sm:w-[140px]"
       />
     </span>
   );
